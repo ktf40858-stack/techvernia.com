@@ -141,7 +141,7 @@
 <h2>What is Claude Code?</h2>
 <p>Claude Code is Anthropic's official agentic coding tool — a terminal-based CLI and IDE extension that lets Claude directly read, edit, and execute code in your project. Unlike AI coding assistants that only suggest completions or chat about code, Claude Code operates as an autonomous agent: it can explore an entire codebase, plan multi-step changes, run tests, fix errors, and commit the results — all from a single prompt.</p>
 <p>Launched in 2025 and significantly upgraded in 2026, Claude Code sits in the same category as Cursor and Devin but takes a terminal-first, agentic approach. It's built for developers who want to delegate substantial coding tasks — "implement this feature", "fix the failing tests in this module", "refactor this service to use the new API" — rather than just get line-by-line completions.</p>
-<p>Claude Code runs on the Claude Sonnet and Claude Opus models, giving it some of the strongest reasoning and code generation capabilities available. Its 200,000-token context window means it can hold an entire medium-sized codebase in context simultaneously — a key advantage over tools that work file-by-file.</p>
+<p>Claude Code runs on the Claude Sonnet and Claude Opus models, giving it some of the strongest reasoning and code generation capabilities available. Its 1,000,000-token context window means it can hold an entire medium-sized codebase in context simultaneously — a key advantage over tools that work file-by-file.</p>
 
 <h2>Key Features</h2>
 
@@ -189,7 +189,7 @@
 <h2>Pricing</h2>
 <ul>
 <li><strong>Claude Pro ($20/mo):</strong> Includes Claude Code access, Claude Sonnet model, 5× more usage than free plan, priority access.</li>
-<li><strong>Claude Max ($100/mo):</strong> Unlimited Claude Code usage, Claude Opus model access, highest priority, ideal for daily heavy development work.</li>
+<li><strong>Claude Max ($100/mo):</strong> 5× Pro usage (usage limits still apply), Claude Opus and Fable model access, priority access, ideal for daily heavy development work.</li>
 <li><strong>API (pay-per-token):</strong> Use Claude Code via the Anthropic API — Claude Sonnet 5.5 at $2/$10 per million input/output tokens, Claude Opus 5.5 at $4/$20. Best for teams integrating Claude Code into CI/CD pipelines.</li>
 <li><strong>Claude for Enterprise (custom):</strong> SSO, custom data retention, admin controls, dedicated support.</li>
 </ul>
@@ -209,8 +209,8 @@
 <tbody>
 <tr class="winner"><td>Claude Code</td><td>$20/mo (Pro)</td><td>Yes (full agent loop)</td><td>1M tokens</td><td>Complex multi-file tasks</td></tr>
 <tr><td>GitHub Copilot</td><td>$10/mo</td><td>Partial (Copilot Agent)</td><td>~16K</td><td>Code completions</td></tr>
-<tr><td>Cursor</td><td>$20/mo</td><td>Yes (Composer)</td><td>~128K</td><td>IDE-native AI editing</td></tr>
-<tr><td>Devin 2</td><td>$500/mo</td><td>Yes (fully autonomous)</td><td>Large</td><td>Autonomous software engineer</td></tr>
+<tr><td>Cursor (now Grok Build)</td><td>$20/mo</td><td>Yes (Composer)</td><td>~128K</td><td>IDE-native AI editing</td></tr>
+<tr><td>Devin</td><td>$20/mo (Pro)</td><td>Yes (fully autonomous)</td><td>Large</td><td>Autonomous software engineer</td></tr>
 <tr><td>Aider</td><td>Free (OSS)</td><td>Yes (CLI)</td><td>Model-dependent</td><td>Open-source CLI coding</td></tr>
 </tbody>
 </table>
@@ -218,7 +218,7 @@
 <div class="verdict-box">
 <h3>Final Verdict</h3>
 <p>Claude Code is the best AI coding agent for developers who want deep reasoning, large context, and genuine autonomy at a reasonable price. The 1M token context window and Claude's best-in-class reasoning make it particularly strong for complex tasks: refactoring a legacy module, implementing a feature that touches multiple services, debugging an obscure race condition across distributed systems.</p>
-<p>At $20/month included in Claude Pro, it's an exceptional value compared to Devin ($500/mo) or Cursor ($20/mo for a narrower capability set). For developers working on substantial engineering challenges — not just line completions — Claude Code is the strongest tool in the category today. Plan ahead: set up a CLAUDE.md for your project, and you'll see it perform at its best from the first session.</p>
+<p>At $20/month included in Claude Pro, it's an exceptional value compared to Devin Max ($200/mo) or Cursor ($20/mo for a narrower capability set). For developers working on substantial engineering challenges — not just line completions — Claude Code is the strongest tool in the category today. Plan ahead: set up a CLAUDE.md for your project, and you'll see it perform at its best from the first session.</p>
 <p><strong>Best for:</strong> Software engineers, backend developers, and technical founders who need an AI that can tackle substantial coding tasks autonomously in the terminal.</p>
 </div>
 

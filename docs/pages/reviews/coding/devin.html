@@ -200,11 +200,11 @@
 <div class="quick-stats">
   <div class="container">
     <div class="quick-stats-grid">
-      <div class="quick-stat"><div class="quick-stat-value" style="color:#6366F1;">$500/mo</div><div class="quick-stat-label">Teams Plan</div></div>
+      <div class="quick-stat"><div class="quick-stat-value" style="color:#6366F1;">$80/mo</div><div class="quick-stat-label">Teams Plan</div></div>
       <div class="quick-stat"><div class="quick-stat-value" style="color:#22CCEE;">~14%</div><div class="quick-stat-label">SWE-Bench Score</div></div>
       <div class="quick-stat"><div class="quick-stat-value" style="color:#6366F1;">Full Stack</div><div class="quick-stat-label">Capability</div></div>
       <div class="quick-stat"><div class="quick-stat-value" style="color:#22CCEE;">2024</div><div class="quick-stat-label">Public Launch</div></div>
-      <div class="quick-stat"><div class="quick-stat-value" style="color:#6366F1;">$2B+</div><div class="quick-stat-label">Valuation</div></div>
+      <div class="quick-stat"><div class="quick-stat-value" style="color:#6366F1;">$48B</div><div class="quick-stat-label">Valuation</div></div>
     </div>
   </div>
 </div>
@@ -220,7 +220,7 @@
             <p><strong>Category redefiner:</strong> Devin is fundamentally different from GitHub Copilot, Cursor, or Continue.dev. Those are <em>code completion assistants</em> that augment a human developer's workflow. Devin is an <em>autonomous agent</em> that operates independently: it reads requirements, plans tasks, writes code, runs tests, fixes bugs, and commits — all on its own.</p>
           </div>
           <p>Launched by Cognition AI in March 2024, Devin was introduced as the world's first fully autonomous AI software engineer. Its debut demo — solving a complete SWE-Bench coding challenge from start to finish — sent shockwaves through the developer community and raised immediate questions about the future of software engineering as a profession.</p>
-          <p>Cognition AI raised over $175M at a $2B+ valuation within months of Devin's launch, backed by Peter Thiel's Founders Fund and other top-tier VCs. The company was founded by Scott Wu (former competitive programming world champion) and a team of elite engineers from DeepMind, Scale AI, and Waymo.</p>
+          <p>Cognition AI raised over $175M at a $2B+ valuation within months of Devin's launch, backed by Peter Thiel's Founders Fund and other top-tier VCs. In September 2026 it raised more than $2B in a Series E at a $48B valuation. The company was founded by Scott Wu (former competitive programming world champion) and a team of elite engineers from DeepMind, Scale AI, and Waymo.</p>
           <p>By 2025–2026, Devin had transitioned from a viral demo to a production tool used by hundreds of engineering teams for handling repetitive coding tasks, migrating legacy codebases, writing tests, and building internal tools.</p>
           <div class="highlight-box">
             <p><strong>2025–2026 Update:</strong> Devin 2.0 introduced significantly improved long-context memory (allowing it to work on large codebases without losing context), a Slack integration for task assignment via chat, and a "Sub-Agent" architecture that lets multiple Devin instances collaborate on the same project simultaneously. The current release is Devin 2.2, launched on February 24, 2026.</p>
@@ -272,7 +272,7 @@
             <div class="cons-card">
               <h4><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#EF4444"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Cons</h4>
               <ul>
-                <li>Expensive — $500/mo Teams plan limits adoption to larger teams</li>
+                <li>Expensive — $80/mo Teams plan limits adoption to larger teams</li>
                 <li>SWE-Bench score (~14%) is impressive but still leaves the majority of complex tasks unsolved</li>
                 <li>Can make incorrect architectural decisions on novel, ambiguous tasks</li>
                 <li>Slower than a human dev for simple tasks (planning overhead)</li>
@@ -287,14 +287,16 @@
         <div class="review-section" id="pricing">
           <h2>Pricing Plans (2026)</h2>
           <table class="pricing-table">
-            <thead><tr><th>Plan</th><th>Price</th><th>ACUs/Month</th><th>Seats</th><th>Best For</th></tr></thead>
+            <thead><tr><th>Plan</th><th>Price</th><th>Usage</th><th>Seats</th><th>Best For</th></tr></thead>
             <tbody>
-              <tr><td><strong>Core</strong></td><td>$20/mo</td><td>10 ACUs</td><td>1</td><td>Individual developers, evaluation</td></tr>
-              <tr class="highlight-plan"><td><strong>Teams ⭐</strong></td><td>$500/mo</td><td>250 ACUs</td><td>Up to 10</td><td>Small-to-mid engineering teams</td></tr>
+              <tr><td><strong>Free</strong></td><td>$0</td><td>Light quota</td><td>1</td><td>Evaluation</td></tr>
+              <tr><td><strong>Pro</strong></td><td>$20/mo</td><td>Increased quotas</td><td>1</td><td>Individual developers</td></tr>
+              <tr><td><strong>Max</strong></td><td>$200/mo</td><td>Significantly higher quotas</td><td>1</td><td>Heavy individual use</td></tr>
+              <tr class="highlight-plan"><td><strong>Teams ⭐</strong></td><td>$80/mo</td><td>Builds on Pro</td><td>Up to 100</td><td>Small-to-mid engineering teams</td></tr>
               <tr><td><strong>Enterprise</strong></td><td>Custom</td><td>Unlimited</td><td>Unlimited</td><td>Large orgs, custom integrations</td></tr>
             </tbody>
           </table>
-          <p style="font-size:var(--text-sm);color:var(--text-tertiary);margin-top:var(--space-md);">ACU = Agent Compute Unit. 1 ACU ≈ 1 hour of active Devin work. Additional ACUs available at $2/ACU. Enterprise plans include dedicated support, on-premise options, and custom security controls.</p>
+          <p style="font-size:var(--text-sm);color:var(--text-tertiary);margin-top:var(--space-md);">Paid plans include usage allowances that refresh daily and weekly; extra usage is billed at API pricing. Enterprise plans include dedicated support, on-premise options, and custom security controls.</p>
         </div>
 
         <div class="review-section" id="comparison">
@@ -307,7 +309,7 @@
               <tr><td>Browses web for docs</td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg></td><td class="check-no"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#EF4444"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg> Limited</td><td class="check-no"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#EF4444"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td></tr>
               <tr><td>IDE integration</td><td class="check-no"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#EF4444"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> (standalone)</td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg> All major IDEs</td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg> VS Code fork</td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg> VS Code</td></tr>
               <tr><td>Inline code completion</td><td class="check-no"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#EF4444"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg> Best-in-class</td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg></td><td class="check-yes"><svg class="neon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="color:#10B981"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-              <tr><td>Starting price</td><td>$20/mo (10 ACUs)</td><td>$10/mo/user</td><td>$20/mo</td><td>Free (open source)</td></tr>
+              <tr><td>Starting price</td><td>Free; Pro $20/mo</td><td>$10/mo/user</td><td>$8/mo (Plus)</td><td>Free (open source)</td></tr>
             </tbody>
           </table>
         </div>
@@ -316,7 +318,7 @@
           <div class="verdict-box">
             <h3>Final Verdict — Is Devin AI Worth It?</h3>
             <p>Devin represents a genuine paradigm shift in AI coding tools. It is not a faster autocomplete — it is an autonomous junior engineer that can handle entire tasks from requirement to pull request. For teams with well-defined, repetitive coding tasks (test writing, migrations, bug fixes, internal tooling), Devin delivers real productivity gains.</p>
-            <p>The $500/month Teams plan is expensive for individuals but reasonable for engineering teams that would otherwise spend 20+ hours/month on the kinds of tasks Devin handles best. The ROI calculation depends heavily on how well you can write clear task specifications.</p>
+            <p>The $80/month Teams plan is expensive for individuals but reasonable for engineering teams that would otherwise spend 20+ hours/month on the kinds of tasks Devin handles best. The ROI calculation depends heavily on how well you can write clear task specifications.</p>
             <p><strong>Recommended for:</strong> Engineering teams with repetitive coding workflows, companies migrating legacy codebases, teams that want to accelerate test coverage, and organizations experimenting with AI-native development pipelines.</p>
             <p><strong>Not recommended for:</strong> Solo developers on a budget (use Cursor or Continue.dev instead), projects requiring constant creative decision-making, or teams without established code review processes.</p>
           </div>
@@ -368,8 +370,8 @@
             <div class="quick-info-item"><span class="quick-info-label">Company</span><span class="quick-info-value">Cognition AI</span></div>
             <div class="quick-info-item"><span class="quick-info-label">Founded</span><span class="quick-info-value">2023</span></div>
             <div class="quick-info-item"><span class="quick-info-label">Public Launch</span><span class="quick-info-value">March 2024</span></div>
-            <div class="quick-info-item"><span class="quick-info-label">Best Plan</span><span class="quick-info-value">Teams ($500/mo)</span></div>
-            <div class="quick-info-item"><span class="quick-info-label">Valuation</span><span class="quick-info-value">$2B+</span></div>
+            <div class="quick-info-item"><span class="quick-info-label">Best Plan</span><span class="quick-info-value">Teams ($80/mo)</span></div>
+            <div class="quick-info-item"><span class="quick-info-label">Valuation</span><span class="quick-info-value">$48B</span></div>
             <div class="quick-info-item"><span class="quick-info-label">SWE-Bench</span><span class="quick-info-value">~14% (Verified)</span></div>
           </div>
         </div>

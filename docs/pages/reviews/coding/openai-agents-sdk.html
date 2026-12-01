@@ -403,7 +403,7 @@ result = Runner.run_sync(weather_agent, <span class="string">"What's the weather
             <div class="cons-card">
               <h4>Cons</h4>
               <ul>
-                <li>Locked to OpenAI models — no Anthropic Claude, Google Gemini, or local models</li>
+                <li>Optimised for OpenAI models — Claude, Gemini or local models go through OpenAI-compatible endpoints or beta adapters (LiteLLM, any-llm)</li>
                 <li>API costs add up at scale — GPT-6 can be expensive for high-volume agents</li>
                 <li>Python and JavaScript/TypeScript (@openai/agents) SDKs are separate packages</li>
                 <li>Less flexible than LangChain for complex RAG pipelines</li>
@@ -451,7 +451,7 @@ result = Runner.run_sync(weather_agent, <span class="string">"What's the weather
             <tbody>
               <tr>
                 <td>Model flexibility</td>
-                <td class="check-no">OpenAI only</td>
+                <td class="check-no">OpenAI-first (other providers via beta adapters)</td>
                 <td class="check-yes">Any LLM provider</td>
                 <td class="check-yes">Any LLM provider</td>
                 <td class="check-yes">Any LLM provider</td>
@@ -545,7 +545,7 @@ result = Runner.run_sync(weather_agent, <span class="string">"What's the weather
           <div class="faq-list">
             <div class="faq-item">
               <button class="faq-question">Can I use the OpenAI Agents SDK with non-OpenAI models (Anthropic Claude, Gemini)? <span class="faq-icon">+</span></button>
-              <div class="faq-answer">No — the OpenAI Agents SDK is designed exclusively for OpenAI models. It uses the OpenAI API client under the hood, and the model parameter accepts OpenAI model names only (such as GPT-6). If you need to use Claude, Gemini, or other providers, consider LangChain (which supports 50+ model providers), CrewAI, or building a custom abstraction. OpenAI has said the SDK may support third-party models in future versions, but there is no timeline as of 2026.</div>
+              <div class="faq-answer">Yes, with caveats. The SDK is optimised for OpenAI models, but it can connect other providers through an OpenAI-compatible endpoint, a custom ModelProvider or a per-agent model, and it ships LiteLLM and any-llm adapters (best-effort, beta) for Claude, Gemini and other models. Feature support varies by provider; for broader multi-provider orchestration, LangChain or CrewAI remain options.</div>
             </div>
             <div class="faq-item">
               <button class="faq-question">What is the difference between the OpenAI Agents SDK and LangChain? <span class="faq-icon">+</span></button>
@@ -725,7 +725,7 @@ result = Runner.run_sync(weather_agent, <span class="string">"What's the weather
       "name": "Can I use the OpenAI Agents SDK with non-OpenAI models like Claude or Gemini?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No — the OpenAI Agents SDK is designed exclusively for OpenAI models. For multi-provider agent frameworks, consider LangChain or CrewAI."
+        "text": "Yes, with caveats. It can connect other providers through an OpenAI-compatible endpoint or a custom model provider, and ships LiteLLM and any-llm adapters (best-effort, beta). For broader multi-provider frameworks, consider LangChain or CrewAI."
       }
     },
     {
