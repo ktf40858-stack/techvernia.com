@@ -262,7 +262,7 @@
    "name": "Can Pinecone be self-hosted?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. It is managed-only, which is both the product's main advantage and its main limitation. Teams needing on-premise deployment should look at Qdrant or Weaviate."
+    "text": "Not as self-managed software. It is a managed service, which is both the product's main advantage and its main limitation; Enterprise customers can have Pinecone run it inside their own cloud account (BYOC), but there is no open-source or self-managed edition. Teams needing on-premise deployment should look at Qdrant or Weaviate."
    }
   },
   {
@@ -488,7 +488,7 @@
 <h4><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg> Disadvantages</h4>
 <ul>
 <li>Consumption pricing is hard to forecast and grows quickly</li>
-<li>No self-hosted option — your vectors live on their infrastructure</li>
+<li>No self-managed option — vectors live on Pinecone's infrastructure unless you buy Enterprise BYOC</li>
 <li>Proprietary, so migration away is a project</li>
 <li>Overkill for small collections a simpler store would handle</li>
 </ul>
@@ -500,8 +500,9 @@
 <thead><tr><th>Plan</th><th>Price</th><th>Key Features</th></tr></thead>
 <tbody>
 <tr><td class="plan-name">Starter</td><td class="price">Free</td><td>Limited storage and queries for prototyping</td></tr>
-<tr><td class="plan-name">Standard</td><td class="price">Usage-based</td><td>Production workloads billed on storage, reads and writes</td></tr>
-<tr><td class="plan-name">Enterprise</td><td class="price">Custom</td><td>Higher limits, compliance controls, dedicated support</td></tr>
+<tr><td class="plan-name">Builder</td><td class="price">$20/mo</td><td>Flat-rate plan for small projects</td></tr>
+<tr><td class="plan-name">Standard</td><td class="price">Usage-based ($50/mo minimum)</td><td>Production workloads billed on storage, reads and writes</td></tr>
+<tr><td class="plan-name">Enterprise</td><td class="price">Usage-based ($500/mo minimum)</td><td>Higher limits, compliance controls, dedicated support</td></tr>
 </tbody>
 </table>
 
@@ -535,7 +536,7 @@
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="faq-item">
 <div class="faq-question"><span>Can Pinecone be self-hosted?</span><span>+</span></div>
-<div class="faq-answer">No. It is managed-only, which is both the product's main advantage and its main limitation. Teams needing on-premise deployment should look at Qdrant or Weaviate.</div>
+<div class="faq-answer">Not as self-managed software. It is a managed service, which is both the product's main advantage and its main limitation; Enterprise customers can have Pinecone run it inside their own cloud account (BYOC), but there is no open-source or self-managed edition. Teams needing on-premise deployment should look at Qdrant or Weaviate.</div>
 </div>
 <div class="faq-item">
 <div class="faq-question"><span>What is hybrid search and why does it matter?</span><span>+</span></div>

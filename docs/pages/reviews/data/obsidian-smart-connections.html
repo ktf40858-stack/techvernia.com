@@ -200,7 +200,7 @@
 <div class="quick-stats-grid">
 <div class="quick-stat"><div class="quick-stat-value">Local</div><div class="quick-stat-label">AI Processing</div></div>
 <div class="quick-stat"><div class="quick-stat-value">Vector</div><div class="quick-stat-label">Embeddings</div></div>
-<div class="quick-stat"><div class="quick-stat-value">Free</div><div class="quick-stat-label">Open Source</div></div>
+<div class="quick-stat"><div class="quick-stat-value">Free</div><div class="quick-stat-label">Source-Available Core</div></div>
 <div class="quick-stat"><div class="quick-stat-value">Chat</div><div class="quick-stat-label">With Notes</div></div>
 <div class="quick-stat"><div class="quick-stat-value">2022</div><div class="quick-stat-label">Plugin Launch</div></div>
 </div>
@@ -220,7 +220,7 @@
 </div>
 
 <h2 id="overview">Overview</h2>
-<p>Obsidian Smart Connections is one of the most highly-rated plugins in the Obsidian community — a free, open-source plugin that transforms Obsidian's knowledge graph from a manual link system into an AI-powered semantic search and connection engine. Built by independent developer Brian Petro, the plugin uses vector embeddings to compute the semantic similarity between all notes in your vault and surfaces the most conceptually related notes in a persistent sidebar panel — without requiring you to manually tag, link, or organize anything.</p>
+<p>Obsidian Smart Connections is one of the most highly-rated plugins in the Obsidian community — a free, source-available plugin that transforms Obsidian's knowledge graph from a manual link system into an AI-powered semantic search and connection engine. Built by independent developer Brian Petro, the plugin uses vector embeddings to compute the semantic similarity between all notes in your vault and surfaces the most conceptually related notes in a persistent sidebar panel — without requiring you to manually tag, link, or organize anything.</p>
 <p>The core innovation is shifting from keyword matching to semantic understanding. Traditional Obsidian search finds notes that contain the exact words you type. Smart Connections finds notes that are about the same concepts, ideas, or topics — even if they use completely different vocabulary. This is particularly valuable for writers, researchers, academics, and thinkers with large vaults (thousands of notes) where related ideas are spread across time and context, and manual connections would take hours to maintain.</p>
 <p>In 2026, Smart Connections has evolved beyond passive connection surfacing to include an AI chat interface ("Smart Chat") that lets you query your entire vault in natural language, asking questions like "What did I write about attention mechanisms?" or "Find all my notes related to stoicism and decision-making." Note that with version 4 the project reportedly moved to an open-core model, and Smart Chat is no longer part of the base Smart Connections plugin. The plugin supports multiple embedding providers — including local models (via Ollama) for users who need complete data privacy — making it one of the most privacy-conscious AI tools in the personal knowledge management space.</p>
 
@@ -263,7 +263,7 @@
 <div class="pros-box">
 <h4><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg> Advantages</h4>
 <ul>
-<li>Free and open-source — no subscription fees for the core plugin</li>
+<li>Free and source-available — no subscription fees for the core plugin</li>
 <li>Local AI option (Ollama) provides complete data privacy</li>
 <li>Automatically discovers connections without manual tagging or linking</li>
 <li>Smart Chat makes querying large vaults conversational and fast</li>
@@ -287,12 +287,12 @@
 <table class="pricing-table">
 <thead><tr><th>Option</th><th>Cost</th><th>Privacy</th><th>Notes</th></tr></thead>
 <tbody>
-<tr><td class="plan-name">Plugin (Free)</td><td class="price">$0</td><td>Data sent to API provider</td><td>Free to install from Obsidian Community Plugins. Requires embedding API key.</td></tr>
+<tr><td class="plan-name">Plugin (Free)</td><td class="price">$0</td><td>Data sent to API provider</td><td>Free to install from Obsidian Community Plugins. Includes a built-in local embedding model; no API key required.</td></tr>
 <tr><td class="plan-name">OpenAI API</td><td class="price">~$1–5/mo typical</td><td>Data sent to OpenAI</td><td>Pay-per-use via your own OpenAI API key. Very low cost for typical vault sizes (&lt;10,000 notes).</td></tr>
 <tr><td class="plan-name">Local (Ollama)</td><td class="price">$0 (hardware only)</td><td>100% local, private</td><td>Run on your own machine. Free but lower embedding quality than cloud APIs.</td></tr>
 </tbody>
 </table>
-<p style="font-size: var(--text-sm); color: var(--text-tertiary); margin-top: calc(-1 * var(--space-md));">The plugin itself is completely free and open-source. The only cost is your embedding API usage (if using cloud providers). For a typical vault of 1,000 notes, initial embedding costs approximately $0.10–0.50 via OpenAI, with minimal ongoing costs as you add new notes.</p>
+<p style="font-size: var(--text-sm); color: var(--text-tertiary); margin-top: calc(-1 * var(--space-md));">The core plugin is free and source-available (Smart Plugins License); an optional Smart Connections Pro license costs $299 for 12 months. The only other cost is embedding API usage (if using cloud providers). For a typical vault of 1,000 notes, initial embedding costs under $0.01 with OpenAI's text-embedding-3-small, with minimal ongoing costs as you add new notes.</p>
 
 <h2 id="use-cases">Best Use Cases</h2>
 <h3>Smart Connections Excels At:</h3>
@@ -332,7 +332,7 @@
 </div>
 <div class="faq-item">
 <div class="faq-question"><span>How much does it cost to embed a large vault?</span><span>+</span></div>
-<div class="faq-answer">Using OpenAI's text-embedding-3-small model (the most common choice), embedding typically costs $0.02 per 1,000 tokens. A typical note with ~200 words is about 300 tokens. For a vault of 1,000 notes, initial embedding costs around $0.06–0.30 — essentially free for most users. For a very large vault of 10,000 notes, expect $0.60–3.00 for initial indexing. Ongoing costs are minimal because only new and modified notes need re-embedding. The plugin shows you estimated costs before embedding so there are no surprises.</div>
+<div class="faq-answer">Using OpenAI's text-embedding-3-small model (the most common choice), embedding costs $0.02 per 1 million tokens. A typical note with ~200 words is about 300 tokens. For a vault of 1,000 notes, initial embedding costs under $0.01 — essentially free for most users. For a very large vault of 10,000 notes, expect roughly $0.06 for initial indexing. Ongoing costs are minimal because only new and modified notes need re-embedding. The plugin shows you estimated costs before embedding so there are no surprises.</div>
 </div>
 <div class="faq-item">
 <div class="faq-question"><span>Does Smart Connections work on mobile (iOS/Android)?</span><span>+</span></div>
@@ -403,7 +403,7 @@
 <li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;border-bottom:1px solid var(--border-color);"><span style="color:var(--text-tertiary);">Creator</span><span style="font-weight:500;">Brian Petro</span></li>
 <li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;border-bottom:1px solid var(--border-color);"><span style="color:var(--text-tertiary);">Plugin Launch</span><span style="font-weight:500;">2022</span></li>
 <li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;border-bottom:1px solid var(--border-color);"><span style="color:var(--text-tertiary);">Platform</span><span style="font-weight:500;">Obsidian Plugin</span></li>
-<li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;border-bottom:1px solid var(--border-color);"><span style="color:var(--text-tertiary);">License</span><span style="font-weight:500;">Open Source</span></li>
+<li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;border-bottom:1px solid var(--border-color);"><span style="color:var(--text-tertiary);">License</span><span style="font-weight:500;">Source-available (Smart Plugins License)</span></li>
 <li style="display:flex;justify-content:space-between;padding:var(--space-sm) 0;"><span style="color:var(--text-tertiary);">Website</span><span style="font-weight:500;color:#0891B2;">obsidian.md</span></li>
 </ul>
 </div>
