@@ -423,7 +423,7 @@
 
 <h2 id="overview">Overview</h2>
 <p>Bland AI is built by engineers for engineers, and its architectural choices all point the same direction: run the whole pipeline yourself, co-located, rather than stitching together third-party providers across the network. Aggressive audio buffering, predictive turn-taking and co-located inference are the specific techniques, and the goal is removing the network hops that add latency and cost in a multi-vendor stack.</p>
-<p>The commercial consequence is the real story: one per-minute rate ($0.14 on Start, $0.12 on Build) covers the language model, speech-to-text and text-to-speech, with no token charges or model-provider pass-throughs; phone service is billed separately. At a thousand calls a day that difference is the entire business case, and it is why Bland shows up in high-volume outbound operations rather than in one-off support deflection projects.</p>
+<p>The commercial consequence is the real story: one per-minute rate ($0.14 on Start, $0.12 on Build) covers the language model, speech-to-text and text-to-speech, with no token charges or model-provider pass-throughs; phone service is billed separately. What it is not, at current published rates, is the cheapest option: Retell's base rate starts at $0.07 per minute before the language model and telephony are added, and its own pricing estimator lands around $0.11 per minute for a typical configuration, so Bland's case rests on its co-located architecture and outbound tooling rather than on price alone.</p>
 <p>Be careful with the latency claims, because published figures disagree. Bland's own architecture targets 400 to 700 milliseconds end to end, while independent testing across large samples measured closer to 800 milliseconds on average. Both can be true depending on configuration and call type — but 800 milliseconds is the threshold where callers start talking over the agent, so test with your own scripts before committing volume.</p>
 
 <h2 id="features">Key Features</h2>
@@ -508,28 +508,28 @@
 <h2 id="use-cases">Best Use Cases</h2>
 <h3>Bland AI Excels At:</h3>
 <ul>
-<li>High-volume outbound calling where per-minute cost dominates</li>
+<li>High-volume outbound campaigns that need concurrency and campaign tooling</li>
 <li>Teams that want fewer bills to reconcile</li>
 <li>Engineering-led deployments integrating voice into a larger system</li>
 <li>Campaigns where concurrency matters more than configurability</li>
 </ul>
 <h3>May Not Be Ideal For:</h3>
 <ul>
-<li>Low-volume use where the price advantage is irrelevant</li>
+<li>Buyers choosing on per-minute price alone: $0.12 to $0.14 plus phone is not the lowest published rate in this category</li>
 <li>Teams needing a no-code builder</li>
 <li>Latency-critical applications until you have tested with your own scripts</li>
 </ul>
 
 <h2 id="comparison">How It Compares</h2>
 <h3>Bland AI vs Retell AI</h3>
-<p>Retell is the better general platform with compliance coverage and a no-code builder; Bland is materially cheaper at volume. Below a few hundred calls a day the difference is noise. Above that, it becomes the deciding factor.</p>
+<p>Retell is the better general platform with compliance coverage and a no-code builder, and it is no longer more expensive: its published base rate starts at $0.07 per minute, with the language model and telephony priced on top, while Bland charges $0.14 on Start or $0.12 on Build (plus $299 a month), with phone billed separately. Model both with your own call mix; Bland's case is its single AI rate and outbound-first design, not a lower bill.</p>
 <h3>Bland AI vs Vapi</h3>
-<p>Vapi lets you choose every provider and tune the pipeline; Bland runs its own stack and passes the savings on. Flexibility versus economics, and the right answer depends entirely on your call volume.</p>
+<p>Vapi lets you choose every provider and tune the pipeline; Bland runs its own stack behind a single per-minute AI rate. Flexibility versus simplicity: compare the all-in cost of both for your own call volume rather than assuming either is cheaper.</p>
 
 <h2 id="verdict">Final Verdict</h2>
 <div class="verdict-box">
 <h3>Our Recommendation</h3>
-<p>Bland AI is the correct choice when outbound volume makes per-minute cost the deciding factor, and it is a defensible architecture rather than a discount. Running the pipeline co-located removes network hops that a multi-vendor stack cannot avoid, and one per-minute AI rate is simpler than reconciling separate model, speech and voice bills. Two cautions: independent latency measurements are less flattering than the architectural claims, so test with your own scripts before committing; and high-volume outbound calling carries regulatory exposure that has nothing to do with the technology and everything to do with how you use it.</p>
+<p>Bland AI is a solid choice for engineering teams running high-volume outbound campaigns who value a self-contained, co-located pipeline and one predictable AI rate, but it is no longer the obvious pick on price. At $0.14 per minute on Start, or $0.12 on Build with a $299 monthly platform fee, and with phone service billed on top, it can cost more per minute than Retell, whose published base rate starts at $0.07. Choose Bland for the architecture and the outbound tooling, and price it against Retell and Vapi with your own call mix before committing. Two cautions: independent latency measurements are less flattering than the architectural claims, so test with your own scripts before committing; and high-volume outbound calling carries regulatory exposure that has nothing to do with the technology and everything to do with how you use it.</p>
 </div>
 
 <h2 id="faq">Frequently Asked Questions</h2>
@@ -559,7 +559,7 @@
 <a class="btn btn-outline" href="https://app.bland.ai/" rel="nofollow sponsored" target="_blank">Start Building</a>
 </div>
 <div class="rating-breakdown">
-<div class="rating-item"><span class="rating-item-label">Cost at Volume</span><div class="rating-item-bar"><div class="rating-item-fill" style="width: 97%"></div></div><span class="rating-item-score">9.7</span></div>
+<div class="rating-item"><span class="rating-item-label">Cost at Volume</span><div class="rating-item-bar"><div class="rating-item-fill" style="width: 72%"></div></div><span class="rating-item-score">7.2</span></div>
 <div class="rating-item"><span class="rating-item-label">Architecture</span><div class="rating-item-bar"><div class="rating-item-fill" style="width: 88%"></div></div><span class="rating-item-score">8.8</span></div>
 <div class="rating-item"><span class="rating-item-label">Latency Consistency</span><div class="rating-item-bar"><div class="rating-item-fill" style="width: 72%"></div></div><span class="rating-item-score">7.2</span></div>
 <div class="rating-item"><span class="rating-item-label">Ease of Adoption</span><div class="rating-item-bar"><div class="rating-item-fill" style="width: 68%"></div></div><span class="rating-item-score">6.8</span></div>
