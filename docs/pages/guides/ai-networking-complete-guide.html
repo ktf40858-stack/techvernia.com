@@ -15,9 +15,9 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Networking & Infrastructure Tools Guide 2025 | TechVernia</title>
-    <meta name="description" content="Guide to AI networking tools for network optimization, AIOps, infrastructure management, and automated network operations.">
-    <meta name="keywords" content="AI networking, AIOps, network optimization, infrastructure AI, network automation">
+    <title>AI Networking Tools Guide 2026: AIOps, Automation, NDR | TechVernia</title>
+    <meta name="description" content="What AI really does in a network in 2026: HPE Mist, Cisco Catalyst Center, Datadog, FortiAIOps, Ansible and NDR. Licensing, defaults and a safe rollout.">
+    <meta name="keywords" content="AI networking tools, AIOps, HPE Mist Marvis, Cisco Catalyst Center, network automation, MCP server network, NDR">
 
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/guides-reviews.css">
@@ -43,6 +43,7 @@
 <!-- premium-theme -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../css/premium.css">
+<link rel="stylesheet" href="../../css/guide-complete.css?v=20261208">
 </head>
 <body>
 <!-- Neural Network Background Animation -->
@@ -77,8 +78,8 @@
 
             <div class="guide-hero-content">
                 <div class="guide-badge">Advanced</div>
-                <h1>AI Networking & Infrastructure Tools Guide 2025</h1>
-                <p class="guide-subtitle">Optimize network operations with AI-driven automation</p>
+                <h1>AI Networking &amp; Infrastructure Tools Guide 2026</h1>
+                <p class="guide-subtitle">Which tools detect, which ones recommend, which ones change your switches, and what to check before you let them</p>
 
                 <div class="guide-meta">
                     <div class="meta-item">
@@ -86,7 +87,7 @@
                             <circle cx="12" cy="12" r="10"/>
                             <polyline points="12 6 12 12 16 14"/>
                         </svg>
-                        <span>35 minutes</span>
+                        <span>9 minutes</span>
                     </div>
                     <div class="meta-item">
                         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -114,390 +115,172 @@
             <div class="toc-card">
                 <h3>Table of Contents</h3>
                 <nav class="toc">
-                    <a href="#introduction" class="toc-link">1. AI-Driven Network Operations</a>
-<a href="#aiops-platforms" class="toc-link">2. AIOps & Monitoring Platforms</a>
-<a href="#network-automation" class="toc-link">3. Network Automation & Orchestration</a>
-<a href="#ai-security" class="toc-link">4. AI for Network Security</a>
-<a href="#implementation" class="toc-link">5. Implementing AI in Network Operations</a>
-<a href="#future-trends" class="toc-link">6. Future of AI in Networking</a>
+                    <a href="#introduction" class="toc-link">1. What "AI" Means in a Network Product</a>
+<a href="#campus-platforms" class="toc-link">2. Campus and Branch: HPE and Cisco</a>
+<a href="#aiops-platforms" class="toc-link">3. Monitoring and Observability Across Vendors</a>
+<a href="#network-automation" class="toc-link">4. Automation: Where Language Models Fit</a>
+<a href="#ai-security" class="toc-link">5. Network Detection and Response</a>
+<a href="#implementation" class="toc-link">6. A Rollout You Can Reverse</a>
+<a href="#choosing" class="toc-link">7. Which Option Fits Your Network</a>
 
                 </nav>
             </div>
 
             <div class="guide-tools-card">
                 <h4>Featured Tools</h4>
-                
     <div class="tool-item">
         <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
-        <span class="tool-name">Tool 1</span>
+        <span class="tool-name"><a href="../reviews/networking/juniper-mist.html">Juniper Mist</a></span>
     </div>
     <div class="tool-item">
         <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
-        <span class="tool-name">Tool 2</span>
+        <span class="tool-name"><a href="../reviews/networking/cisco-ai.html">Cisco AI Network Analytics</a></span>
     </div>
-    
+    <div class="tool-item">
+        <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+        <span class="tool-name"><a href="../reviews/networking/datadog.html">Datadog</a></span>
+    </div>
+    <div class="tool-item">
+        <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+        <span class="tool-name"><a href="../reviews/networking/ansible.html">Ansible</a></span>
+    </div>
+    <div class="tool-item">
+        <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+        <span class="tool-name"><a href="../reviews/cybersecurity/vectra-ai.html">Vectra AI</a></span>
+    </div>
             </div>
         </div>
 
         <article class="guide-content">
-            
+
         <section id="introduction" class="guide-section">
-            <h2>AI-Driven Network Operations</h2>
-            
-                    <p>AI is transforming network management from reactive troubleshooting to predictive optimization. This guide covers 8+ AI networking tools for modern infrastructure.</p>
-
-                    <h3>AI Applications in Networking</h3>
-                    <ul>
-                        <li><strong>AIOps</strong>: Automated incident detection and resolution</li>
-                        <li><strong>Network Optimization</strong>: AI-driven traffic routing and load balancing</li>
-                        <li><strong>Predictive Maintenance</strong>: Forecast failures before they happen</li>
-                        <li><strong>Security</strong>: Anomaly detection and threat identification</li>
-                        <li><strong>Capacity Planning</strong>: ML-powered demand forecasting</li>
-                    </ul>
-
-                    <div class="callout callout-success">
-                        <h4>Operational Impact</h4>
-                        <p>Organizations using AI networking tools report 70% reduction in network downtime, 50% faster incident resolution, and 40% lower operational costs.</p>
-                    </div>
-                
+            <h2>What "AI" Means in a Network Product</h2>
+            <p>Vendors use the same two letters for very different things. Before comparing products, place each feature on this ladder. The higher it sits, the more damage a wrong answer can do, and the more control you need around it.</p>
+            <table>
+                <thead><tr><th style="padding: 8px 12px; text-align: left;">Level</th><th style="padding: 8px 12px; text-align: left;">What the tool does</th><th style="padding: 8px 12px; text-align: left;">Example</th><th style="padding: 8px 12px; text-align: left;">If it is wrong</th></tr></thead>
+                <tbody>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;">1. Detect</td><td style="padding: 8px 12px; vertical-align: top;">Learns a baseline and flags deviations</td><td style="padding: 8px 12px; vertical-align: top;">Splunk ITSI adaptive thresholds, Catalyst Center baselining</td><td style="padding: 8px 12px; vertical-align: top;">A noisy or missed alert</td></tr>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;">2. Explain</td><td style="padding: 8px 12px; vertical-align: top;">Correlates events, answers questions in plain language</td><td style="padding: 8px 12px; vertical-align: top;">Marvis assistant, Cisco AI Assistant</td><td style="padding: 8px 12px; vertical-align: top;">Time lost on a wrong lead</td></tr>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;">3. Recommend</td><td style="padding: 8px 12px; vertical-align: top;">Proposes a fix or a path that a person approves</td><td style="padding: 8px 12px; vertical-align: top;">Cisco AI Canvas, SD-WAN path recommendations</td><td style="padding: 8px 12px; vertical-align: top;">A bad change, if the reviewer trusts it blindly</td></tr>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;">4. Act</td><td style="padding: 8px 12px; vertical-align: top;">Changes the network itself</td><td style="padding: 8px 12px; vertical-align: top;">Marvis self-driving actions, Darktrace Autonomous Response</td><td style="padding: 8px 12px; vertical-align: top;">An outage or a blocked user</td></tr>
+                </tbody>
+            </table>
+            <p>Most networks are still at the bottom of that ladder. In September 2024 <a href="https://www.gartner.com/en/newsroom/press-releases/2024-09-18-gartner-says-30-percent-of-enterprises-will-automate-more-than-half-of-their-network-activities-by-2026" target="_blank" rel="noopener">Gartner forecast</a> that 30% of enterprises would automate more than half of their network activities by 2026, up from under 10% in mid-2023. Read the other way, that forecast left 70% of enterprises below the halfway mark.</p>
         </section>
-        
+
+        <section id="campus-platforms" class="guide-section">
+            <h2>Campus and Branch: HPE and Cisco</h2>
+            <p>For wired and wireless access, the AI comes with the infrastructure. You do not buy Marvis or Catalyst Center for someone else's access points, so this choice is really a hardware choice.</p>
+            <h3>HPE Mist and HPE Aruba Central</h3>
+            <p>HPE completed its purchase of Juniper Networks on July 2, 2025, and now owns two campus management platforms. It says it will keep selling and supporting both until further notice. They are converging from below: <a href="https://www.techtarget.com/searchnetworking/opinion/Networking-takes-center-stage-at-HPE-Discover-2026" target="_blank" rel="noopener">at HPE Discover in June 2026</a> the company showed an access point that can run with either platform and brought Marvis Actions into Aruba Central. In October 2026 it announced EdgeConnect SD-WAN integration, planned for Mist during 2026 and for Aruba Central in the first half of 2027.</p>
+            <p>The documentation also lists what Marvis may change by itself. According to <a href="https://networkingdocs.hpe.com/documentation/us/en/software/mist/mist-aiops/topics/concept/self-driving-marvis-actions.html" target="_blank" rel="noopener">HPE</a>:</p>
+            <ul>
+                <li><strong>On by default:</strong> recovery of a stuck switch port, the response to intermittent WAN connectivity, and DFS channel optimization, which cannot be turned off.</li>
+                <li><strong>Off by default:</strong> firmware upgrades on non-compliant access points, dynamic capacity optimization, the rogue DHCP server action, and the action that shuts a port when a Layer 2 loop is detected.</li>
+                <li><strong>Scope:</strong> permissions are set for the whole organization or per site, and the site setting wins. That makes a one-site pilot simple.</li>
+            </ul>
+            <p>On cost, plan for two layers: a base Assurance subscription (wireless, wired or WAN), plus a Marvis subscription of the matching type for each device. Our <a href="../reviews/networking/juniper-mist.html">Juniper Mist review</a> covers the platform in more detail.</p>
+            <h3>Cisco Catalyst Center and Cloud Control</h3>
+            <p>Cisco DNA Center is now called Catalyst Center. Unlike Mist, it can run in your own data center. The <a href="https://www.cisco.com/c/en/us/products/collateral/networking/catalyst-center-3-3-1-ds.html" target="_blank" rel="noopener">3.3.1 data sheet</a> lists physical appliances and virtual versions for VMware ESXi, KVM, AWS and Azure. The ESXi version asks for 32 vCPUs, 256 GB of RAM and 3 TB of storage, so it is not a side project for a small team. Third-party devices appear for reachability and topology, which is visibility, not full management.</p>
+            <p>Its AI features include baselines learned from your own network, endpoint classification, and an assistant for monitoring, troubleshooting and documentation questions. The analytics engine works on-premises and in the Cisco cloud. If your policy restricts telemetry leaving the site, ask which features still work without the cloud part.</p>
+            <p>The newer layer is <strong>Cisco Cloud Control</strong>, with AI Canvas as its shared workspace. <a href="https://www.techtarget.com/searchitoperations/news/366643670/Cisco-Cloud-Control-unites-AgenticOps-for-IT-infrastructure" target="_blank" rel="noopener">Announced on June 2, 2026</a> in controlled availability, it has three license tiers and optional AI token packs. Cisco states that agents propose actions and your team approves them. Some parts are still in development, so get availability for your region in writing.</p>
+        </section>
+
         <section id="aiops-platforms" class="guide-section">
-            <h2>AIOps & Monitoring Platforms</h2>
-            
-                    <h3>1. Comprehensive AIOps Platforms</h3>
-
-                    <h4>Mist AI (Juniper)</h4>
-                    <ul>
-                        <li>AI-driven wireless and wired networking</li>
-                        <li>Marvis VNA (Virtual Network Assistant)</li>
-                        <li>Automated troubleshooting and remediation</li>
-                        <li>Predictive recommendations</li>
-                        <li>User experience monitoring</li>
-                    </ul>
-
-                    <h4>Cisco DNA Center</h4>
-                    <ul>
-                        <li>AI/ML for network automation</li>
-                        <li>AI Endpoint Analytics</li>
-                        <li>Network insights and recommendations</li>
-                        <li>Automated policy enforcement</li>
-                        <li>Integration with Cisco portfolio</li>
-                    </ul>
-
-                    <h4>Aruba (HPE) AI Insights</h4>
-                    <ul>
-                        <li>Cloud-native network management</li>
-                        <li>AI-powered troubleshooting</li>
-                        <li>Client health monitoring</li>
-                        <li>RF optimization</li>
-                        <li>Anomaly detection</li>
-                    </ul>
-
-                    <h3>2. Network Performance Monitoring</h3>
-
-                    <h4>Datadog Network Performance Monitoring</h4>
-                    <ul>
-                        <li>AI-powered anomaly detection</li>
-                        <li>Service dependency mapping</li>
-                        <li>Network flow monitoring</li>
-                        <li>Integration with APM and infrastructure</li>
-                    </ul>
-
-                    <h4>ThousandEyes (Cisco)</h4>
-                    <ul>
-                        <li>Internet and cloud intelligence</li>
-                        <li>Path visualization</li>
-                        <li>AI insights for outages</li>
-                        <li>SaaS monitoring</li>
-                    </ul>
-
-                    <h3>3. Log Analytics & Observability</h3>
-
-                    <h4>Splunk IT Service Intelligence (ITSI)</h4>
-                    <ul>
-                        <li>AI-powered service monitoring</li>
-                        <li>Predictive analytics</li>
-                        <li>Anomaly detection</li>
-                        <li>Event correlation</li>
-                    </ul>
-
-                    <h4>Elastic Observability</h4>
-                    <ul>
-                        <li>APM, logs, metrics, uptime</li>
-                        <li>Machine learning for anomalies</li>
-                        <li>Root cause analysis</li>
-                        <li>Open source foundation</li>
-                    </ul>
-
-                    <div class="callout callout-info">
-                        <h4>AIOps Best Practice</h4>
-                        <p>Start with monitoring and alerting. Add AI for anomaly detection. Finally, enable automated remediation only after validating AI accuracy for 3-6 months.</p>
-                    </div>
-                
+            <h2>Monitoring and Observability Across Vendors</h2>
+            <p>If your network mixes vendors, an independent monitoring tool gives you one baseline across all of them. It will find and explain problems; it will not fix your switches.</p>
+            <ul>
+                <li><strong><a href="../reviews/networking/datadog.html">Datadog</a>:</strong> sells Cloud Network Monitoring (traffic between hosts and services) separately from Network Device Monitoring (routers, switches, firewalls). List prices start at about $5 per host and $7 per device per month on annual billing. It suits teams that already send application data to Datadog.</li>
+                <li><strong><a href="../reviews/networking/splunk.html">Splunk ITSI</a>:</strong> adaptive thresholds are recalculated every night, by default from the previous seven days. <a href="https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/5.0/advanced-thresholding/create-adaptive-kpi-thresholds-in-itsi" target="_blank" rel="noopener">Splunk's documentation</a> warns that a KPI needs history and a visible pattern. A monthly backup peak will not fit in a seven-day window.</li>
+                <li><strong>Cisco ThousandEyes:</strong> answers the question "is it us or the provider?". Its Internet Insights service detects outages from the pooled, anonymized results of tests run by its customers, but only for the providers in its catalog.</li>
+                <li><strong>FortiAIOps:</strong> covers wireless, wired and SD-WAN on Fortinet equipment. The license is annual and per device, with monitoring, AI insights and SD-WAN licensed separately. Since version 3.4 it connects to FortiManager.</li>
+                <li><strong><a href="../reviews/networking/zabbix.html">Zabbix</a>:</strong> a free, open-source base if you need solid polling and alerting before you need any AI.</li>
+            </ul>
+            <p>For WAN paths, Cisco Catalyst SD-WAN offers Predictive Path Recommendations, powered by ThousandEyes WAN Insights. Cisco's licensing FAQ includes it in the Advantage tier for up to six application lists. The analysis uses flow metadata, not payloads.</p>
         </section>
-        
+
         <section id="network-automation" class="guide-section">
-            <h2>Network Automation & Orchestration</h2>
-            
-                    <h3>1. Intent-Based Networking</h3>
-
-                    <h4>Cisco DNA (as orchestrator)</h4>
-                    <ul>
-                        <li>Translate business intent to network policies</li>
-                        <li>Automated provisioning</li>
-                        <li>Closed-loop assurance</li>
-                        <li>Policy-based segmentation</li>
-                    </ul>
-
-                    <h4>Apstra (Juniper)</h4>
-                    <ul>
-                        <li>Intent-based data center networking</li>
-                        <li>Multi-vendor support</li>
-                        <li>Automated validation</li>
-                        <li>Continuous monitoring</li>
-                    </ul>
-
-                    <h3>2. Infrastructure as Code for Networking</h3>
-
-                    <h4>Terraform</h4>
-                    <ul>
-                        <li>Network resource provisioning</li>
-                        <li>Multi-cloud networking</li>
-                        <li>Version-controlled configs</li>
-                        <li>GitOps workflows</li>
-                    </ul>
-
-                    <h4>Ansible for Networking</h4>
-                    <ul>
-                        <li>Agentless automation</li>
-                        <li>Network device configuration</li>
-                        <li>Backup and compliance</li>
-                        <li>Playbooks for common tasks</li>
-                    </ul>
-
-                    <h3>3. SD-WAN with AI</h3>
-
-                    <h4>Fortinet Secure SD-WAN</h4>
-                    <ul>
-                        <li>AI-powered application steering</li>
-                        <li>Self-healing WAN</li>
-                        <li>Integrated security</li>
-                        <li>Cloud on-ramp optimization</li>
-                    </ul>
-
-                    <h4>Cisco Viptela (SD-WAN)</h4>
-                    <ul>
-                        <li>Application-aware routing</li>
-                        <li>Predictive path selection</li>
-                        <li>Multi-cloud integration</li>
-                        <li>SLA-based policies</li>
-                    </ul>
-
-                    <div class="callout callout-success">
-                        <h4>Automation ROI</h4>
-                        <p>Network automation reduces configuration time by 80%, eliminates 95% of manual errors, and allows 1 engineer to manage 5x more devices.</p>
-                    </div>
-                
+            <h2>Automation: Where Language Models Fit</h2>
+            <p>A chatbot can write a plausible access list in seconds. The hard part is proving that the list does what you meant on your network. The useful pattern in 2026 is to let the model draft, and let deterministic tools decide.</p>
+            <ol>
+                <li><strong>Source of truth.</strong> NetBox Labs publishes an open-source <a href="https://github.com/netboxlabs/netbox-mcp-server" target="_blank" rel="noopener">MCP server for NetBox</a>. It is read-only, so an assistant can look up prefixes, devices and change logs without editing them. Give it a read-only token, and set its authentication token before exposing it over HTTP, because that access is open by default.</li>
+                <li><strong>Draft.</strong> The model writes an <a href="../reviews/networking/ansible.html">Ansible</a> playbook or a <a href="../reviews/networking/terraform.html">Terraform</a> plan, never raw commands on a live device.</li>
+                <li><strong>Validate offline.</strong> <a href="https://github.com/batfish/batfish" target="_blank" rel="noopener">Batfish</a> builds a model from configuration files and tests reachability, failure cases and policy without touching a device. It supports Cisco, Juniper, Arista, Fortinet, Palo Alto Networks, SONiC and others; Aruba support is limited.</li>
+                <li><strong>Approve and run.</strong> A person reviews the difference in Git, then the automation platform runs it with its own credentials and its own log.</li>
+            </ol>
+            <p>Red Hat is moving in the same direction. Ansible Automation Platform 2.7, <a href="https://developers.redhat.com/articles/2026/06/10/whats-new-red-hat-ansible-automation-platform-2-7" target="_blank" rel="noopener">presented in June 2026</a>, has an MCP server through which external AI tools can check jobs and launch workflows. It is a Technology Preview, which Red Hat does not support for production use.</p>
+            <p>In the data center, <strong>Apstra Data Center Director</strong> (now HPE) compares the live fabric with a declared intent. It is multivendor, with Arista EOS, Cisco NX-OS and SONiC versions on its qualified list alongside Junos. Check the feature matrix, because functions differ by operating system.</p>
         </section>
-        
+
         <section id="ai-security" class="guide-section">
-            <h2>AI for Network Security</h2>
-            
-                    <h3>1. Network Detection & Response (NDR)</h3>
-
-                    <h4>Darktrace</h4>
-                    <ul>
-                        <li>Self-learning AI for network security</li>
-                        <li>Cyber AI Analyst for investigation</li>
-                        <li>Autonomous Response (Antigena)</li>
-                        <li>Detects insider threats and zero-days</li>
-                    </ul>
-
-                    <h4>Vectra AI</h4>
-                    <ul>
-                        <li>Attack signal intelligence</li>
-                        <li>Hybrid/multi-cloud visibility</li>
-                        <li>Prioritized threat detections</li>
-                        <li>Recall for forensics</li>
-                    </ul>
-
-                    <h4>ExtraHop Reveal(x)</h4>
-                    <ul>
-                        <li>Real-time network analytics</li>
-                        <li>Behavioral detections</li>
-                        <li>Lateral movement tracking</li>
-                        <li>Investigation workflows</li>
-                    </ul>
-
-                    <h3>2. Firewall & Security with AI</h3>
-
-                    <h4>Palo Alto Networks (with AI)</h4>
-                    <ul>
-                        <li>ML-powered threat prevention</li>
-                        <li>WildFire cloud analysis</li>
-                        <li>DNS Security with AI</li>
-                        <li>IoT device identification</li>
-                    </ul>
-
-                    <h4>Fortinet FortiGuard AI</h4>
-                    <ul>
-                        <li>AI-driven threat intelligence</li>
-                        <li>Zero-day protection</li>
-                        <li>Automated response</li>
-                        <li>Integrated with FortiGate</li>
-                    </ul>
-
-                    <h3>3. DDoS Protection</h3>
-                    <ul>
-                        <li><strong>Cloudflare</strong>: AI-powered DDoS mitigation at edge</li>
-                        <li><strong>Akamai Prolexic</strong>: ML for attack pattern recognition</li>
-                        <li><strong>AWS Shield Advanced</strong>: Automatic DDoS response</li>
-                    </ul>
-
-                    <div class="callout callout-warning">
-                        <h4>False Positive Challenge</h4>
-                        <p>AI security tools can generate alert fatigue. Tune aggressively and use AI for prioritization, not just detection. Aim for <5 high-priority alerts per day.</p>
-                    </div>
-                
+            <h2>Network Detection and Response</h2>
+            <p>NDR products watch traffic for behavior that a firewall rule does not describe, such as lateral movement or unusual data transfers. They differ most on two points: what they do with encryption, and whether they act.</p>
+            <table>
+                <thead><tr><th style="padding: 8px 12px; text-align: left;">Product</th><th style="padding: 8px 12px; text-align: left;">Encrypted traffic</th><th style="padding: 8px 12px; text-align: left;">Response</th></tr></thead>
+                <tbody>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;"><a style="color: var(--accent-primary);" href="../reviews/cybersecurity/vectra-ai.html">Vectra AI</a></td><td style="padding: 8px 12px; vertical-align: top;">Vendor states it detects without decryption</td><td style="padding: 8px 12px; vertical-align: top;">Sends prioritized signals to SIEM, SOAR and EDR tools</td></tr>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;">ExtraHop RevealX</td><td style="padding: 8px 12px; vertical-align: top;">Can decrypt TLS, including 1.3, with session keys forwarded from your servers</td><td style="padding: 8px 12px; vertical-align: top;">Investigation first; packet forensics and IDS are add-on modules</td></tr>
+                    <tr><td style="padding: 8px 12px; vertical-align: top;"><a style="color: var(--accent-primary);" href="../reviews/cybersecurity/darktrace.html">Darktrace</a></td><td style="padding: 8px 12px; vertical-align: top;">Models the normal behavior of each device</td><td style="padding: 8px 12px; vertical-align: top;">Can block a connection, enforce normal behavior or quarantine a device</td></tr>
+                </tbody>
+            </table>
+            <p>Darktrace's response feature, formerly called Antigena, has a Human Confirmation mode where each action waits for an operator. Start there. Exclude domain controllers, voice gateways and medical or industrial devices until you have read several weeks of proposed actions.</p>
         </section>
-        
+
         <section id="implementation" class="guide-section">
-            <h2>Implementing AI in Network Operations</h2>
-            
-                    <h3>1. Assessment Phase</h3>
-                    <ol>
-                        <li><strong>Current State</strong>: Document existing network and tools</li>
-                        <li><strong>Pain Points</strong>: Identify top 5 operational challenges</li>
-                        <li><strong>Data Availability</strong>: AI needs logs, metrics, flows</li>
-                        <li><strong>Skills Gap</strong>: Assess team readiness for AIOps</li>
-                    </ol>
-
-                    <h3>2. Pilot Implementation</h3>
-                    <ol>
-                        <li><strong>Choose Use Case</strong>: Start with monitoring/alerting, not automation</li>
-                        <li><strong>Deploy in Parallel</strong>: Run AI alongside existing tools</li>
-                        <li><strong>Baseline Learning</strong>: Give AI 2-4 weeks to learn normal behavior</li>
-                        <li><strong>Validate Detections</strong>: Review AI alerts for accuracy</li>
-                        <li><strong>Tune Thresholds</strong>: Reduce false positives</li>
-                    </ol>
-
-                    <h3>3. Scaling to Production</h3>
-                    <ul>
-                        <li><strong>Expand Coverage</strong>: Add more network segments</li>
-                        <li><strong>Integration</strong>: Connect to ITSM, SIEM, orchestration</li>
-                        <li><strong>Runbooks</strong>: Define automated responses for common issues</li>
-                        <li><strong>Feedback Loop</strong>: Mark AI recommendations as helpful/not</li>
-                    </ul>
-
-                    <h3>4. Maturity Model</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Level</th>
-                                <th>Capabilities</th>
-                                <th>Timeline</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1. Reactive</td>
-                                <td>Manual monitoring, ticket-based</td>
-                                <td>Baseline</td>
-                            </tr>
-                            <tr>
-                                <td>2. Proactive</td>
-                                <td>AI-powered alerting</td>
-                                <td>Months 0-6</td>
-                            </tr>
-                            <tr>
-                                <td>3. Predictive</td>
-                                <td>Forecast issues before impact</td>
-                                <td>Months 6-12</td>
-                            </tr>
-                            <tr>
-                                <td>4. Prescriptive</td>
-                                <td>AI recommends fixes</td>
-                                <td>Months 12-18</td>
-                            </tr>
-                            <tr>
-                                <td>5. Autonomous</td>
-                                <td>Self-healing network</td>
-                                <td>Months 18-24</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <div class="callout callout-info">
-                        <h4>Change Management</h4>
-                        <p>Network engineers may fear AI replacing them. Position AI as a "copilot" that handles routine tasks, freeing engineers for strategic work and learning new skills.</p>
-                    </div>
-                
+            <h2>A Rollout You Can Reverse</h2>
+            <ol>
+                <li><strong>Fix the inputs.</strong> Correct NTP, consistent hostnames, complete SNMP or streaming telemetry, and an inventory that matches reality. Bad data gives a confident wrong answer.</li>
+                <li><strong>Record your baseline.</strong> Note tickets per week, mean time to resolve and changes rolled back, from your own ticketing system. Vendor percentages cannot replace these numbers.</li>
+                <li><strong>Run in parallel.</strong> Keep current alerts for at least one full business cycle, including a month-end. Mark each AI finding as right, wrong or useless.</li>
+                <li><strong>Automate one low-risk action.</strong> Bouncing a stuck access port is a good candidate. Changing a trunk or a routing policy is not.</li>
+                <li><strong>Write the stop procedure.</strong> Who turns the action off, from where, and does it still work if the cloud portal is unreachable?</li>
+            </ol>
+            <div class="callout callout-warning">
+                <h4>Treat the agent as a privileged user</h4>
+                <p>An assistant that reads logs also reads text written by attackers: hostnames, user agents, DNS names. Give it its own account, the smallest role that works, and separate logging. Our article on <a href="../blog/ai-soc-agent-prompt-injection-tool-gateway-2026.html">prompt injection against an AI SOC agent</a> shows how such an attack works.</p>
+            </div>
         </section>
-        
-        <section id="future-trends" class="guide-section">
-            <h2>Future of AI in Networking</h2>
-            
-                    <h3>Emerging Trends 2025-2026</h3>
 
-                    <h4>1. Self-Driving Networks</h4>
-                    <ul>
-                        <li>Zero-touch provisioning and configuration</li>
-                        <li>Autonomous optimization based on intent</li>
-                        <li>Self-healing without human intervention</li>
-                        <li>Gartner predicts 10% of networks fully autonomous by 2026</li>
-                    </ul>
-
-                    <h4>2. Digital Twins for Networks</h4>
-                    <ul>
-                        <li>Virtual network replicas for testing</li>
-                        <li>Simulate changes before deployment</li>
-                        <li>AI-driven what-if scenarios</li>
-                        <li>Continuous validation</li>
-                    </ul>
-
-                    <h4>3. Natural Language Network Management</h4>
-                    <ul>
-                        <li>"Block traffic from suspicious IPs" → AI creates ACL</li>
-                        <li>ChatOps for network operations</li>
-                        <li>Voice-controlled network management</li>
-                    </ul>
-
-                    <h4>4. AI-Native Network Protocols</h4>
-                    <ul>
-                        <li>Routing protocols with built-in ML</li>
-                        <li>AI-optimized TCP congestion control</li>
-                        <li>Intent-based policies in protocol layer</li>
-                    </ul>
-
-                    <h3>Skills Network Engineers Need</h3>
-                    <ul>
-                        <li><strong>Data Science Basics</strong>: Understand ML models and training</li>
-                        <li><strong>APIs & Automation</strong>: REST, NETCONF, gRPC, Python</li>
-                        <li><strong>Cloud Networking</strong>: Multi-cloud and hybrid architectures</li>
-                        <li><strong>Security</strong>: Zero-trust, microsegmentation</li>
-                        <li><strong>DevOps/GitOps</strong>: Infrastructure as code, CI/CD</li>
-                    </ul>
-
-                    <div class="callout callout-success">
-                        <h4>2026 Network Operations</h4>
-                        <p>By 2026, 60% of large enterprises will use AIOps for network management. Self-healing resolves 70% of incidents automatically. Network engineers evolve to "network architects" focused on strategy, not configuration.</p>
-                    </div>
-                
+        <section id="choosing" class="guide-section">
+            <h2>Which Option Fits Your Network</h2>
+            <ul>
+                <li><strong>New campus, small team, cloud allowed:</strong> HPE Mist, with self-driving actions limited to one pilot site.</li>
+                <li><strong>Existing Cisco campus, or management must stay on-premises:</strong> Catalyst Center, after checking appliance sizing and the cloud part of the analytics.</li>
+                <li><strong>Mixed vendors, cloud workloads:</strong> Datadog or Splunk for detection, with Ansible for changes.</li>
+                <li><strong>Fortinet from branch to firewall:</strong> FortiAIOps with FortiManager.</li>
+                <li><strong>Limited budget:</strong> Zabbix, NetBox and Batfish, plus an assistant with read-only access.</li>
+            </ul>
+            <h3>Questions to put to every vendor</h3>
+            <ul>
+                <li>Which actions are enabled on the first day, and can each one be disabled?</li>
+                <li>What telemetry leaves our site, where is it stored, and is it used to train shared models?</li>
+                <li>What still works if the subscription ends or the cloud is unreachable?</li>
+                <li>Is AI usage metered, and what happens when the tokens run out?</li>
+                <li>Can we export the full log of what the AI proposed and what it changed?</li>
+            </ul>
+            <h3>Will these tools replace network engineers?</h3>
+            <p>The documented automatic actions are narrow: bounce a port, add a missing VLAN, choose a channel. Design, change approval, vendor negotiation and the unusual outage stay with people. The skills that gain value are reading a diff, Git, APIs such as NETCONF and REST, and knowing the protocols well enough to see when a fluent answer is wrong. Browse every product we cover in the <a href="../categories/ai-networking.html">AI networking category</a>.</p>
         </section>
-        
 
             <!-- Related Guides -->
             <section class="related-guides">
                 <h2>Related Guides</h2>
                 <div class="guides-grid">
-                    
     <div class="guide-card">
-        <h4>Related Guide 1</h4>
-        <p>Description</p>
-        <a href="#" class="btn-link">Read Guide →</a>
+        <h4>AI Cybersecurity Tools Guide</h4>
+        <p>Detection, endpoint and SOC tools that sit next to the network layer.</p>
+        <a href="ai-cybersecurity-complete-guide.html" class="btn-link">Read more →</a>
     </div>
-    
+    <div class="guide-card">
+        <h4>Datadog vs Splunk vs New Relic</h4>
+        <p>A side-by-side look at three observability platforms.</p>
+        <a href="../blog/aiops-monitoring-comparison.html" class="btn-link">Read more →</a>
+    </div>
+    <div class="guide-card">
+        <h4>Best AI Tools for Network Engineers</h4>
+        <p>Assistants and coding tools for the engineer's own workstation.</p>
+        <a href="../blog/best-ai-tools-network-engineers-2026.html" class="btn-link">Read more →</a>
+    </div>
                 </div>
             </section>
         </article>
