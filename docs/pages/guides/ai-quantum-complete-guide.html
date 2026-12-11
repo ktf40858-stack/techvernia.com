@@ -15,9 +15,9 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI & Quantum Computing Complete Guide 2025 | TechVernia</title>
-    <meta name="description" content="Introduction to quantum computing with AI applications - IBM Quantum, quantum machine learning, and hybrid quantum-classical algorithms.">
-    <meta name="keywords" content="quantum computing, quantum AI, IBM Quantum, quantum machine learning, hybrid algorithms">
+    <title>Quantum Computing and AI Guide 2026: Platforms, Costs, Limits | TechVernia</title>
+    <meta name="description" content="A practical 2026 guide to quantum computing for IT teams: what it can and cannot do for AI, IBM, Braket, Azure, Google and D-Wave compared, pricing, a first project and post-quantum cryptography.">
+    <meta name="keywords" content="quantum computing 2026, quantum AI, IBM Quantum, Amazon Braket, Azure Quantum, qubits, post-quantum cryptography, Qiskit">
 
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/guides-reviews.css">
@@ -77,9 +77,9 @@
             </div>
 
             <div class="guide-hero-content">
-                <div class="guide-badge">Advanced</div>
-                <h1>AI & Quantum Computing Complete Guide 2025</h1>
-                <p class="guide-subtitle">Explore the convergence of AI and quantum computing</p>
+                <div class="guide-badge">Intermediate</div>
+                <h1>Quantum Computing and AI Guide 2026</h1>
+                <p class="guide-subtitle">What quantum computers can really do for AI teams today, how to access them, what it costs, and what to prepare now</p>
 
                 <div class="guide-meta">
                     <div class="meta-item">
@@ -87,7 +87,7 @@
                             <circle cx="12" cy="12" r="10"/>
                             <polyline points="12 6 12 12 16 14"/>
                         </svg>
-                        <span>45 minutes</span>
+                        <span>11 minutes</span>
                     </div>
                     <div class="meta-item">
                         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -96,13 +96,13 @@
                             <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
                             <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
                         </svg>
-                        <span>Researchers & Advanced Technologists</span>
+                        <span>IT Leaders &amp; Developers</span>
                     </div>
                     <div class="meta-item">
                         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                             <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
                         </svg>
-                        <span>Advanced</span>
+                        <span>Intermediate</span>
                     </div>
                 </div>
             </div>
@@ -115,19 +115,22 @@
             <div class="toc-card">
                 <h3>Table of Contents</h3>
                 <nav class="toc">
-                    <a href="#introduction" class="toc-link">1. Quantum Computing & AI Convergence</a>
-<a href="#quantum-platforms" class="toc-link">2. Quantum Computing Platforms</a>
-<a href="#quantum-ml" class="toc-link">3. Quantum Machine Learning</a>
-<a href="#hybrid-algorithms" class="toc-link">4. Hybrid Quantum-Classical Algorithms</a>
-<a href="#practical-guide" class="toc-link">5. Practical Quantum Computing Guide</a>
-<a href="#future-trends" class="toc-link">6. Future of Quantum Computing & AI</a>
+<a href="#introduction" class="toc-link">1. Where Quantum Stands in 2026</a>
+<a href="#ai-and-quantum" class="toc-link">2. Where AI and Quantum Really Meet</a>
+<a href="#hardware" class="toc-link">3. Hardware Types and Builders</a>
+<a href="#platforms" class="toc-link">4. Choosing a Cloud Platform</a>
+<a href="#costs" class="toc-link">5. How Access Is Priced</a>
+<a href="#first-project" class="toc-link">6. Run a First Project</a>
+<a href="#pqc" class="toc-link">7. The Urgent Part: Cryptography</a>
+<a href="#limits" class="toc-link">8. Claims to Question</a>
+<a href="#faq" class="toc-link">9. FAQ</a>
 
                 </nav>
             </div>
 
             <div class="guide-tools-card">
                 <h4>Featured Tools</h4>
-                
+
     <div class="tool-item">
         <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
         <span class="tool-name"><a href="../reviews/quantum/ibm-quantum.html">IBM Quantum</a></span>
@@ -144,402 +147,186 @@
         <span class="tool-icon"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
         <span class="tool-name"><a href="../reviews/quantum/azure-quantum.html">Azure Quantum</a></span>
     </div>
-    
+
             </div>
         </div>
 
         <article class="guide-content">
-            
+
         <section id="introduction" class="guide-section">
-            <h2>Quantum Computing & AI Convergence</h2>
-            
-                    <p>Quantum computing and AI are converging to solve problems impossible for classical computers. This guide introduces quantum computing fundamentals and AI applications.</p>
-
-                    <h3>Why Quantum + AI?</h3>
-                    <ul>
-                        <li><strong>Speed</strong>: Quantum algorithms can solve certain problems exponentially faster</li>
-                        <li><strong>Optimization</strong>: Quantum annealing for complex optimization problems</li>
-                        <li><strong>Machine Learning</strong>: Quantum ML models with unique advantages</li>
-                        <li><strong>Simulation</strong>: Quantum systems simulate quantum phenomena</li>
-                    </ul>
-
-                    <div class="callout callout-info">
-                        <h4>Current State (2025)</h4>
-                        <p>Quantum computers have 100-1000 qubits but limited coherence. Quantum advantage demonstrated for specific problems. Practical quantum AI applications are 5-10 years away, but research is accelerating.</p>
-                    </div>
-
-                    <div class="callout callout-warning">
-                        <h4>Learning Curve</h4>
-                        <p>Quantum computing requires understanding linear algebra, quantum mechanics, and complex mathematics. This guide provides a practical introduction for AI practitioners.</p>
-                    </div>
-                
+            <h2>Where Quantum Computing Stands in 2026</h2>
+<p>A quantum computer is not a faster general-purpose machine. It is a specialized processor that may, for a narrow set of problems, reach answers that classical computers cannot reach in reasonable time. For almost everything an IT team runs today, including training and serving AI models, classical CPUs and GPUs remain the right tool.</p>
+<p>What changed recently is the quality of the evidence. Three facts frame the year:</p>
+<ul>
+<li><strong>First verifiable advantage results.</strong> In October 2025, Google published in Nature its <a href="https://blog.google/technology/research/quantum-echoes-willow-verifiable-quantum-advantage/" rel="noopener noreferrer" target="_blank">Quantum Echoes</a> experiment on its 105-qubit Willow chip, a physics computation that Google says ran 13,000 times faster than the best classical method it compared against, with a result another quantum computer can check. In November 2026, <a href="https://www.ibm.com/quantum/blog/qdc-2026" rel="noopener noreferrer" target="_blank">IBM stated</a> that computations beyond purely classical methods, with verifiable results, were achieved during the year.</li>
+<li><strong>Error correction is moving from theory to early hardware.</strong> Quantinuum launched its <a href="https://www.quantinuum.com/" rel="noopener noreferrer" target="_blank">Helios</a> system in November 2025 with 98 physical qubits and reported 48 error-corrected logical qubits.</li>
+<li><strong>Fault-tolerant machines are still roadmap items.</strong> IBM targets 2029 for Starling, its first fault-tolerant system; Quantinuum targets 2029 for Apollo; Microsoft said in June 2026 it expects a scalable machine by 2029.</li>
+</ul>
+<p>These advantage results concern specific scientific problems. None of them is a speedup for a business workload such as forecasting, routing or model training.</p>
+<div class="callout callout-info">
+<h4>Physical and logical qubits</h4>
+<p>A physical qubit is one hardware element, and it makes errors. A logical qubit is built from several physical qubits with error correction, so it can run long calculations. Vendor headlines usually count physical qubits. Ask which number is quoted, and at what two-qubit gate fidelity.</p>
+</div>
         </section>
-        
-        <section id="quantum-platforms" class="guide-section">
-            <h2>Quantum Computing Platforms</h2>
-            
-                    <h3>1. Cloud Quantum Computers</h3>
 
-                    <h4>IBM Quantum</h4>
-                    <ul>
-                        <li>127-qubit Quantum Eagle processor</li>
-                        <li>Qiskit: Open-source quantum SDK (Python)</li>
-                        <li>Free access to quantum computers via cloud</li>
-                        <li>Quantum runtime for hybrid algorithms</li>
-                        <li>Enterprise plans available</li>
-                    </ul>
+        <section id="ai-and-quantum" class="guide-section">
+            <h2>Where AI and Quantum Really Meet</h2>
+<p>The phrase "quantum AI" mixes two directions that are at very different stages.</p>
+<h3>AI helping quantum computers: real and growing</h3>
+<p>Machine learning is already useful for building and running quantum hardware. Google DeepMind's <a href="https://www.nature.com/articles/s41586-024-08148-8" rel="noopener noreferrer" target="_blank">AlphaQubit</a>, published in Nature in November 2024, is a neural network that decodes quantum errors more accurately than earlier methods on Google's experiments, although Google notes it is still too slow to correct a superconducting processor in real time. Microsoft says it used its agentic AI platform to help design its Majorana 2 chip; see our article on <a href="../blog/microsoft-majorana2-quantum-ai-2026.html">what Majorana 2 means</a>. AI is also used for calibration, circuit optimization and generating quantum code.</p>
+<h3>Quantum computers helping AI: still research</h3>
+<p>Quantum machine learning (QML) uses parameterized quantum circuits as models, or quantum kernels as feature maps. Libraries such as <a href="../reviews/quantum/xanadu-pennylane.html">PennyLane</a> and Qiskit Machine Learning make these experiments easy to write. The obstacles are structural:</p>
+<ul>
+<li><strong>Data loading:</strong> encoding a large classical dataset into quantum states can cost more than the speedup it is meant to enable.</li>
+<li><strong>Training difficulties:</strong> many variational circuits have flat optimization landscapes, so gradients vanish as circuits grow.</li>
+<li><strong>Classical competition:</strong> GPU-based methods keep improving, and published QML results are mostly small datasets where classical baselines do as well.</li>
+</ul>
+<p>Treat QML as a research and skills topic. No credible source shows a production AI workload that runs better on a quantum computer today.</p>
+        </section>
 
-                    <h4>Google Quantum AI</h4>
-                    <ul>
-                        <li>Sycamore processor (53 qubits)</li>
-                        <li>Claimed quantum supremacy (2019)</li>
-                        <li>Cirq: Python library for quantum circuits</li>
-                        <li>Focus on research applications</li>
-                    </ul>
+        <section id="hardware" class="guide-section">
+            <h2>Hardware Types and Who Builds Them</h2>
+<p>The technology behind the qubit decides speed, connectivity and error rates. No type has won.</p>
+<div class="comparison-table">
+<table>
+<thead>
+<tr><th>Type</th><th>Examples (December 2026)</th><th>Strengths</th><th>Trade-offs</th></tr>
+</thead>
+<tbody>
+<tr><td>Superconducting</td><td>IBM Heron (156 qubits) and Nighthawk r2 (120 qubits), Google Willow (105), Rigetti Cepheus (108), IQM</td><td>Fast gates, mature fabrication</td><td>Needs dilution refrigerators; limited connectivity between qubits</td></tr>
+<tr><td>Trapped ion</td><td>IonQ Forte (36 qubits on Azure), Quantinuum Helios (98), AQT</td><td>High fidelity, every qubit can interact with every other</td><td>Slower gates, so fewer shots per second</td></tr>
+<tr><td>Neutral atom</td><td>QuEra Aquila, Pasqal Fresnel (100 qubits)</td><td>Large, reconfigurable arrays</td><td>Several devices run in analog mode, a different programming model</td></tr>
+<tr><td>Quantum annealing</td><td>D-Wave Advantage2 (more than 4,400 qubits)</td><td>Built for optimization problems</td><td>Not a universal gate-based computer; qubit counts are not comparable with the rows above</td></tr>
+<tr><td>Topological</td><td>Microsoft Majorana 1 and 2</td><td>Designed for built-in error protection</td><td>Experimental; Microsoft's claims are still debated by physicists</td></tr>
+</tbody>
+</table>
+</div>
+<p>Roadmaps worth tracking: IBM announced Nighthawk r3 in November 2026, designed for 520 qubits, with two linked into a 1,040-qubit system planned for 2027. IonQ launched its 256-qubit <a href="https://www.ionq.com/quantum-systems/superion-256" rel="noopener noreferrer" target="_blank">Superion 256</a> in September 2026, with first deliveries expected in 2027. These are plans, not capacity you can book today.</p>
+        </section>
 
-                    <h4>Amazon Braket</h4>
-                    <ul>
-                        <li>Access to D-Wave, IonQ, Rigetti hardware</li>
-                        <li>Managed Jupyter notebooks</li>
-                        <li>Hybrid quantum-classical algorithms</li>
-                        <li>Pay-per-shot pricing</li>
-                    </ul>
+        <section id="platforms" class="guide-section">
+            <h2>Choosing a Cloud Platform</h2>
+<p>Most organizations will never own a quantum computer. They rent time through a cloud service. Choose by the hardware you need and the account you already have.</p>
+<div class="comparison-table">
+<table>
+<thead>
+<tr><th>Platform</th><th>Hardware available</th><th>Choose it when</th><th>Watch out for</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../reviews/quantum/ibm-quantum.html">IBM Quantum</a></td><td>IBM superconducting processors only</td><td>You want Qiskit, a free tier on real hardware and large processors</td><td>Big step from pay-as-you-go to committed plans</td></tr>
+<tr><td><a href="../reviews/quantum/amazon-braket.html">Amazon Braket</a></td><td>AQT, IonQ, IQM, QuEra, Rigetti, plus simulators</td><td>You want to compare vendors inside an existing AWS account</td><td>Per-shot prices vary by a factor of almost 200 between devices</td></tr>
+<tr><td><a href="../reviews/quantum/azure-quantum.html">Azure Quantum</a></td><td>IonQ, Pasqal, Quantinuum, Rigetti</td><td>You work in Azure, or need Quantinuum hardware through one bill</td><td>Each provider has its own pricing model</td></tr>
+<tr><td><a href="../reviews/quantum/d-wave-leap.html">D-Wave Leap</a></td><td>D-Wave annealers and hybrid solvers</td><td>Your problem can be written as an optimization</td><td>D-Wave is no longer offered on Braket; you need a direct account</td></tr>
+<tr><td>Google Quantum AI</td><td>Willow, through a research early-access program</td><td>You are a research group with a strong proposal</td><td>No self-service commercial access; <a href="../reviews/quantum/google-cirq.html">Cirq</a> is open source and runs on simulators</td></tr>
+</tbody>
+</table>
+</div>
+<p>Hardware lists from the <a href="https://aws.amazon.com/braket/pricing/" rel="noopener noreferrer" target="_blank">Braket pricing page</a> and <a href="https://learn.microsoft.com/en-us/azure/quantum/qc-target-list" rel="noopener noreferrer" target="_blank">Azure Quantum provider list</a>, checked in December 2026. Vendors add and retire devices often, so verify before you plan a project around one machine.</p>
+<div class="callout callout-info">
+<h4>Software is mostly portable</h4>
+<p>Qiskit, Cirq and PennyLane all have plugins for several hardware providers. Writing your code in one of them keeps the option to change platform, but each provider still needs its own account, quotas and billing.</p>
+</div>
+        </section>
 
-                    <h4>Microsoft Azure Quantum</h4>
-                    <ul>
-                        <li>Q# programming language</li>
-                        <li>Access to Quantinuum, IonQ, Rigetti</li>
-                        <li>Quantum-inspired optimization</li>
-                        <li>Integration with Azure ML</li>
-                    </ul>
+        <section id="costs" class="guide-section">
+            <h2>How Quantum Access Is Priced</h2>
+<p>Two billing models dominate: time on the processor, or a fee per task plus a fee per shot (one run of the circuit). Prices below are public list prices as of December 2026.</p>
+<div class="comparison-table">
+<table>
+<thead>
+<tr><th>Service</th><th>Unit</th><th>Public price</th></tr>
+</thead>
+<tbody>
+<tr><td>IBM Quantum Open</td><td>QPU time</td><td>Free, up to 10 minutes per month</td></tr>
+<tr><td>IBM Pay-As-You-Go</td><td>QPU time, billed per second</td><td>From $96 per minute</td></tr>
+<tr><td>IBM Flex / Premium</td><td>Committed minutes</td><td>From $72 per minute (400-minute minimum) / from $48 per minute (5,200-minute minimum)</td></tr>
+<tr><td>Amazon Braket</td><td>Per task + per shot</td><td>$0.30 per task, plus $0.000425 (Rigetti Cepheus) to $0.08 (IonQ Forte) per shot</td></tr>
+<tr><td>Amazon Braket simulators</td><td>Simulation time</td><td>One free hour per month during the first 12 months</td></tr>
+<tr><td>Azure Quantum, D-Wave Leap, on-premises systems</td><td>Provider plans or contracts</td><td>Varies by provider; price on request for dedicated systems</td></tr>
+</tbody>
+</table>
+</div>
+<p>Sources: <a href="https://www.ibm.com/quantum/pricing" rel="noopener noreferrer" target="_blank">IBM Quantum pricing</a> and <a href="https://aws.amazon.com/braket/pricing/" rel="noopener noreferrer" target="_blank">Amazon Braket pricing</a>. A simple calculation shows why the unit matters: on Braket, 1,000 shots cost about $80.30 on IonQ Forte and about $0.73 on Rigetti Cepheus. The cheaper run is not the better one; the devices differ in fidelity and connectivity, and a noisier device may need many more shots or error mitigation circuits.</p>
+<div class="callout callout-warning">
+<h4>Hidden costs</h4>
+<p>Error mitigation multiplies the number of circuits. Iterative algorithms send hundreds of jobs. On IBM, a reserved session is billed for wall-clock time, including the time your own classical code spends between jobs. Set spending limits and estimate usage on a simulator first.</p>
+</div>
+        </section>
 
-                    <h3>2. Quantum Hardware Types</h3>
+        <section id="first-project" class="guide-section">
+            <h2>Run a First Project Without Wasting Budget</h2>
+<p>A first project should build skills and give you a realistic view of the technology, not promise a business result.</p>
+<ol>
+<li><strong>Pick a problem you can check classically.</strong> A small chemistry model, a toy optimization or a known algorithm. If you cannot verify the answer, you cannot tell noise from signal.</li>
+<li><strong>Start on a local simulator.</strong> It is free and exact for small circuits.</li>
+<li><strong>Move to a free or low-cost tier.</strong> The IBM Open plan or a small Braket task with a fixed shot budget.</li>
+<li><strong>Compare with a classical baseline.</strong> Record time, cost and accuracy for both. For optimization, a good classical solver is the benchmark, not a naive script.</li>
+<li><strong>Write down what you learned.</strong> The output of a first project is a team that understands error rates, transpilation and queue times.</li>
+</ol>
+<p>Code examples written for Qiskit before version 1.0 (released in 2024) often use <code>execute</code> and <code>Aer.get_backend</code>, which no longer work. The current pattern uses primitives. This Bell-state example runs locally with Qiskit 2.x:</p>
+<pre><code class="language-python">from qiskit import QuantumCircuit
+from qiskit.primitives import StatevectorSampler
 
-                    <h4>Gate-Based Quantum Computers</h4>
-                    <ul>
-                        <li><strong>Superconducting Qubits</strong>: IBM, Google (fast but require extreme cooling)</li>
-                        <li><strong>Trapped Ions</strong>: IonQ, Quantinuum (high fidelity, slower gates)</li>
-                        <li><strong>Neutral Atoms</strong>: QuEra, Pasqal (scalable, emerging)</li>
-                        <li><strong>Photonic</strong>: PsiQuantum, Xanadu (room temperature potential)</li>
-                    </ul>
-
-                    <h4>Quantum Annealers</h4>
-                    <ul>
-                        <li><strong>D-Wave</strong>: 5000+ qubit annealer for optimization</li>
-                        <li>Not universal quantum computer, but practical for specific problems</li>
-                        <li>Used for logistics, finance, drug discovery</li>
-                    </ul>
-
-                    <h3>3. Getting Started with IBM Qiskit</h3>
-                    <p>Example: Creating a quantum circuit for superposition</p>
-                    <pre><code class="language-python">
-from qiskit import QuantumCircuit, execute, Aer
-
-# Create a quantum circuit with 1 qubit
-qc = QuantumCircuit(1)
-
-# Apply Hadamard gate (creates superposition)
+# Two qubits in an entangled Bell state
+qc = QuantumCircuit(2)
 qc.h(0)
+qc.cx(0, 1)
+qc.measure_all()  # adds a classical register named "meas"
 
-# Measure the qubit
-qc.measure_all()
-
-# Run on simulator
-simulator = Aer.get_backend('qasm_simulator')
-result = execute(qc, simulator, shots=1000).result()
-counts = result.get_counts()
-
-print(counts)  # Output: {'0': ~500, '1': ~500}
-                    </code></pre>
-
-                    <div class="callout callout-success">
-                        <h4>Free Learning Resources</h4>
-                        <ul>
-                            <li>IBM Quantum Learning Platform</li>
-                            <li>Qiskit Textbook (free online)</li>
-                            <li>Microsoft Quantum Katas</li>
-                            <li>AWS Braket Tutorials</li>
-                        </ul>
-                    </div>
-                
+sampler = StatevectorSampler()
+result = sampler.run([qc], shots=1000).result()[0]
+print(result.data.meas.get_counts())  # roughly half '00', half '11'
+</code></pre>
+<p>To run the same circuit on real hardware, you transpile it for a specific processor and use the provider's sampler, as described in <a href="https://quantum.cloud.ibm.com/docs/en/guides/hello-world" rel="noopener noreferrer" target="_blank">IBM's getting-started documentation</a>.</p>
         </section>
-        
-        <section id="quantum-ml" class="guide-section">
-            <h2>Quantum Machine Learning</h2>
-            
-                    <h3>1. Quantum ML Algorithms</h3>
 
-                    <h4>Variational Quantum Eigensolver (VQE)</h4>
-                    <ul>
-                        <li>Finds ground state energy of molecules</li>
-                        <li>Applications: drug discovery, materials science</li>
-                        <li>Hybrid quantum-classical algorithm</li>
-                        <li>Available in Qiskit, Cirq, PennyLane</li>
-                    </ul>
-
-                    <h4>Quantum Approximate Optimization Algorithm (QAOA)</h4>
-                    <ul>
-                        <li>Solves combinatorial optimization problems</li>
-                        <li>Applications: logistics, scheduling, portfolio optimization</li>
-                        <li>Better than classical for certain graph problems</li>
-                    </ul>
-
-                    <h4>Quantum Neural Networks (QNNs)</h4>
-                    <ul>
-                        <li>Parameterized quantum circuits as neural networks</li>
-                        <li>Potential advantages in specific learning tasks</li>
-                        <li>Still experimental, limited to small datasets</li>
-                        <li>Libraries: PennyLane, TensorFlow Quantum</li>
-                    </ul>
-
-                    <h3>2. Quantum Machine Learning Frameworks</h3>
-
-                    <h4>PennyLane (Xanadu)</h4>
-                    <ul>
-                        <li>Quantum ML library with PyTorch/TensorFlow integration</li>
-                        <li>Differentiable quantum programming</li>
-                        <li>Supports multiple quantum backends</li>
-                        <li>Variational quantum algorithms</li>
-                    </ul>
-
-                    <h4>TensorFlow Quantum (Google)</h4>
-                    <ul>
-                        <li>Quantum ML with TensorFlow</li>
-                        <li>Hybrid quantum-classical models</li>
-                        <li>Integration with Keras</li>
-                        <li>Quantum data encoding</li>
-                    </ul>
-
-                    <h4>Qiskit Machine Learning</h4>
-                    <ul>
-                        <li>Quantum kernels and classifiers</li>
-                        <li>Neural network training</li>
-                        <li>Feature maps and quantum circuits</li>
-                    </ul>
-
-                    <h3>3. Practical Quantum ML Applications</h3>
-
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Application</th>
-                                <th>Classical Approach</th>
-                                <th>Quantum Advantage</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Portfolio Optimization</td>
-                                <td>Heuristics, slow</td>
-                                <td>QAOA finds better solutions faster</td>
-                            </tr>
-                            <tr>
-                                <td>Drug Discovery</td>
-                                <td>Approximate simulations</td>
-                                <td>VQE simulates molecules exactly</td>
-                            </tr>
-                            <tr>
-                                <td>Logistics Routing</td>
-                                <td>Classical optimization</td>
-                                <td>Quantum annealing for large instances</td>
-                            </tr>
-                            <tr>
-                                <td>Feature Engineering</td>
-                                <td>Manual or AutoML</td>
-                                <td>Quantum feature maps (experimental)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <div class="callout callout-warning">
-                        <h4>Reality Check</h4>
-                        <p>Current quantum computers (NISQ era - Noisy Intermediate-Scale Quantum) have limited qubits and high error rates. Quantum ML is mostly research. Classical ML still dominates for practical applications in 2025.</p>
-                    </div>
-                
+        <section id="pqc" class="guide-section">
+            <h2>The Urgent Part: Post-Quantum Cryptography</h2>
+<p>For most IT teams, the quantum topic that needs action in 2026 is not computing but encryption. A large fault-tolerant quantum computer could break RSA and elliptic-curve cryptography. Data encrypted and recorded today could be decrypted later ("harvest now, decrypt later"), so data that must stay secret for years is already exposed.</p>
+<ul>
+<li><strong>Standards exist.</strong> NIST published <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" rel="noopener noreferrer" target="_blank">FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA)</a> in August 2024. HQC was selected in 2025 as an additional key-establishment algorithm, and a Falcon-based signature standard is still in progress.</li>
+<li><strong>Deadlines are set.</strong> NIST's final <a href="https://csrc.nist.gov/pubs/ir/8547/final" rel="noopener noreferrer" target="_blank">IR 8547</a> (October 2026) deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them under NIST standards after 2035. For US federal agencies, high-value and high-impact systems must adopt post-quantum key establishment by December 31, 2030 and post-quantum signatures by December 31, 2031.</li>
+</ul>
+<p>Practical steps: inventory where you use RSA and elliptic curves (TLS, VPN, SSH, code signing, PKI), ask vendors for their post-quantum roadmap in writing, support TLS 1.3, and test hybrid key exchange where your software supports it. Our article on <a href="../blog/ai-finds-weaknesses-cryptography-post-quantum-2026.html">preparing a post-quantum plan</a> details a five-step approach.</p>
         </section>
-        
-        <section id="hybrid-algorithms" class="guide-section">
-            <h2>Hybrid Quantum-Classical Algorithms</h2>
-            
-                    <h3>1. Why Hybrid Approaches?</h3>
-                    <ul>
-                        <li>Leverage quantum speedup for specific subroutines</li>
-                        <li>Classical computers handle data preprocessing and postprocessing</li>
-                        <li>Mitigate quantum hardware limitations</li>
-                        <li>Practical near-term applications</li>
-                    </ul>
 
-                    <h3>2. Hybrid Algorithm Patterns</h3>
-
-                    <h4>Variational Quantum Algorithms</h4>
-                    <ol>
-                        <li><strong>Classical</strong>: Prepare parameters for quantum circuit</li>
-                        <li><strong>Quantum</strong>: Execute parameterized circuit, measure result</li>
-                        <li><strong>Classical</strong>: Optimize parameters based on measurement</li>
-                        <li><strong>Repeat</strong> until convergence</li>
-                    </ol>
-
-                    <h4>Quantum-Enhanced ML Pipeline</h4>
-                    <ol>
-                        <li><strong>Classical</strong>: Load and preprocess data</li>
-                        <li><strong>Classical</strong>: Encode features into quantum states</li>
-                        <li><strong>Quantum</strong>: Quantum feature transformation or kernel</li>
-                        <li><strong>Classical</strong>: Train classical model on quantum features</li>
-                        <li><strong>Classical</strong>: Prediction and evaluation</li>
-                    </ol>
-
-                    <h3>3. Use Cases in Industry</h3>
-
-                    <h4>Finance (JP Morgan, Goldman Sachs)</h4>
-                    <ul>
-                        <li>Portfolio optimization with quantum annealing</li>
-                        <li>Monte Carlo simulation with quantum amplitude estimation</li>
-                        <li>Risk analysis</li>
-                    </ul>
-
-                    <h4>Pharma (Roche, AstraZeneca)</h4>
-                    <ul>
-                        <li>Molecular simulation with VQE</li>
-                        <li>Protein folding optimization</li>
-                        <li>Drug-drug interaction prediction</li>
-                    </ul>
-
-                    <h4>Logistics (Volkswagen, Airbus)</h4>
-                    <ul>
-                        <li>Traffic flow optimization</li>
-                        <li>Flight route planning</li>
-                        <li>Supply chain optimization</li>
-                    </ul>
-
-                    <div class="callout callout-info">
-                        <h4>Getting Started with Hybrids</h4>
-                        <p>Start with quantum-inspired algorithms (classical simulations of quantum approaches) like simulated annealing or tensor networks. They provide similar benefits without quantum hardware.</p>
-                    </div>
-                
+        <section id="limits" class="guide-section">
+            <h2>Claims to Question</h2>
+<p>Quantum marketing moves faster than the hardware. Ask these questions before you believe a headline or sign a contract:</p>
+<ul>
+<li><strong>Advantage over what?</strong> Was the comparison made against the best classical method, or a convenient one? Classical researchers have answered several past advantage claims with better algorithms.</li>
+<li><strong>Which qubits?</strong> Physical or logical, at what fidelity, and with what connectivity? An annealer's qubit count cannot be compared with a gate-based processor's.</li>
+<li><strong>Whose numbers?</strong> Many figures, such as speedups and error rates, come from the vendor. Look for peer-reviewed papers or independent replication.</li>
+<li><strong>Plan or product?</strong> Roadmap dates often slip. Book only what is listed on the provider's device page today.</li>
+<li><strong>"Quantum-inspired"</strong> usually means a classical algorithm. It can be useful, but it runs on ordinary hardware and should be priced like it.</li>
+</ul>
+<div class="callout callout-warning">
+<h4>Export controls and data location</h4>
+<p>Several countries, including the United States, control exports of some quantum hardware and technology. If your data has residency requirements, ask each provider in which country and region your jobs and results are processed.</p>
+</div>
         </section>
-        
-        <section id="practical-guide" class="guide-section">
-            <h2>Practical Quantum Computing Guide</h2>
-            
-                    <h3>1. Prerequisites for Learning Quantum</h3>
-                    <ul>
-                        <li><strong>Linear Algebra</strong>: Vectors, matrices, eigenvalues (essential)</li>
-                        <li><strong>Probability Theory</strong>: Born rule, measurement statistics</li>
-                        <li><strong>Complex Numbers</strong>: Quantum amplitudes are complex</li>
-                        <li><strong>Python Programming</strong>: For Qiskit, Cirq, PennyLane</li>
-                        <li><strong>Quantum Mechanics</strong>: Helpful but not strictly required</li>
-                    </ul>
 
-                    <h3>2. Learning Path</h3>
-                    <ol>
-                        <li><strong>Week 1-2</strong>: Linear algebra refresher (MIT OpenCourseWare)</li>
-                        <li><strong>Week 3-4</strong>: Qiskit Textbook: Quantum States and Qubits</li>
-                        <li><strong>Week 5-6</strong>: Single-qubit and multi-qubit gates</li>
-                        <li><strong>Week 7-8</strong>: Quantum algorithms (Deutsch-Jozsa, Grover's)</li>
-                        <li><strong>Week 9-10</strong>: Variational algorithms (VQE, QAOA)</li>
-                        <li><strong>Week 11-12</strong>: Quantum machine learning with PennyLane</li>
-                    </ol>
-
-                    <h3>3. Hands-On Projects</h3>
-                    <ol>
-                        <li><strong>Quantum Random Number Generator</strong>: Use superposition</li>
-                        <li><strong>Quantum Teleportation</strong>: Implement the protocol</li>
-                        <li><strong>Grover's Search</strong>: Search unstructured database</li>
-                        <li><strong>VQE for H2 Molecule</strong>: Find ground state energy</li>
-                        <li><strong>Quantum Classifier</strong>: Binary classification with quantum circuit</li>
-                    </ol>
-
-                    <h3>4. Free Tools & Resources</h3>
-                    <ul>
-                        <li><strong>IBM Quantum Composer</strong>: Visual circuit builder</li>
-                        <li><strong>Qiskit Tutorials</strong>: Jupyter notebooks</li>
-                        <li><strong>Microsoft Q# Kata</strong>: Interactive coding exercises</li>
-                        <li><strong>Xanadu Quantum Codebook</strong>: Hands-on quantum ML</li>
-                        <li><strong>Quantum Computing Playground</strong>: WebGL quantum simulator</li>
-                    </ul>
-
-                    <h3>5. When to Use Quantum (Decision Tree)</h3>
-                    <ul>
-                        <li><strong>Optimization problem with >1000 variables?</strong> → Consider quantum annealing (D-Wave)</li>
-                        <li><strong>Need to simulate quantum system?</strong> → Use VQE on IBM Quantum</li>
-                        <li><strong>Large-scale machine learning?</strong> → Stick with classical (for now)</li>
-                        <li><strong>Cryptography application?</strong> → Shor's algorithm (future threat), quantum key distribution (available now)</li>
-                    </ul>
-
-                    <div class="callout callout-success">
-                        <h4>Career Opportunities</h4>
-                        <p>Quantum computing roles at IBM, Google, Microsoft, Amazon, startups (IonQ, Rigetti, Xanadu). Salaries: $150K-300K for quantum algorithm developers. High demand, limited talent pool.</p>
-                    </div>
-                
+        <section id="faq" class="guide-section">
+            <h2>Frequently Asked Questions</h2>
+<h3>Will quantum computers speed up AI model training?</h3>
+<p>Not with current hardware. Quantum machine learning remains a research field, and no production AI workload is known to run better on a quantum computer today. The proven link in 2026 runs the other way: AI helps decode errors and design quantum hardware.</p>
+<h3>Can I try a real quantum computer for free?</h3>
+<p>Yes. IBM's Open plan gives up to 10 minutes per month on real processors. Amazon Braket offers one free hour of simulation per month during the first year, but hardware tasks are paid.</p>
+<h3>When will quantum computers break RSA?</h3>
+<p>Nobody can give a reliable date. What is fixed is the response: NIST will deprecate RSA and elliptic-curve algorithms after 2030 and disallow them after 2035. Migration takes years, so planning should start now.</p>
+<h3>Should my company invest in quantum computing now?</h3>
+<p>Most companies should spend on post-quantum cryptography first. A small skills program on free or pay-as-you-go access makes sense for organizations in chemistry, materials, finance or logistics research. Large committed contracts make sense only with a funded research program and clear problems.</p>
+<h3>Which programming language should I learn?</h3>
+<p>Python. Qiskit, Cirq and PennyLane are all Python libraries, and Microsoft's quantum tools also support Python alongside its Q# language. Linear algebra matters more than the choice of library.</p>
         </section>
-        
-        <section id="future-trends" class="guide-section">
-            <h2>Future of Quantum Computing & AI</h2>
-            
-                    <h3>Milestones Expected 2025-2030</h3>
 
-                    <h4>2025-2026: NISQ Era Continues</h4>
-                    <ul>
-                        <li>1000-qubit systems commercially available</li>
-                        <li>Error rates improve from 0.1% to 0.01%</li>
-                        <li>First practical quantum advantage in optimization</li>
-                        <li>Quantum ML research accelerates</li>
-                    </ul>
 
-                    <h4>2027-2028: Quantum Utility Era</h4>
-                    <ul>
-                        <li>Quantum error correction demonstrated</li>
-                        <li>10,000+ logical qubits</li>
-                        <li>Quantum chemistry applications in pharma production use</li>
-                        <li>Hybrid quantum-AI models outperform classical in niches</li>
-                    </ul>
-
-                    <h4>2029-2030: Fault-Tolerant Quantum</h4>
-                    <ul>
-                        <li>1M+ physical qubits, 1000+ logical qubits</li>
-                        <li>Practical quantum algorithms for cryptography (threat to RSA)</li>
-                        <li>Quantum AI discovers new materials, drugs</li>
-                        <li>Quantum internet early deployments</li>
-                    </ul>
-
-                    <h3>Quantum AI Research Frontiers</h3>
-                    <ul>
-                        <li><strong>Quantum GANs</strong>: Quantum generative models</li>
-                        <li><strong>Quantum Reinforcement Learning</strong>: QL algorithms</li>
-                        <li><strong>Quantum NLP</strong>: Language models with quantum circuits</li>
-                        <li><strong>Quantum Federated Learning</strong>: Privacy-preserving quantum ML</li>
-                    </ul>
-
-                    <h3>Preparing for Quantum Future</h3>
-                    <ol>
-                        <li><strong>Learn Quantum Basics</strong>: Start now, even if not immediately practical</li>
-                        <li><strong>Post-Quantum Cryptography</strong>: Migrate to quantum-safe algorithms (NIST standards)</li>
-                        <li><strong>Monitor Industry</strong>: Track quantum startups and enterprise adoption</li>
-                        <li><strong>Experiment</strong>: Use free cloud quantum computers for prototyping</li>
-                        <li><strong>Join Community</strong>: Qiskit Slack, quantum ML conferences</li>
-                    </ol>
-
-                    <h3>Investment & Market</h3>
-                    <ul>
-                        <li>Quantum computing market: $10B by 2030</li>
-                        <li>Quantum AI subset: $2-3B by 2030</li>
-                        <li>Major players: IBM, Google, Microsoft, Amazon, D-Wave</li>
-                        <li>Venture funding: $3B+ in quantum startups (2020-2025)</li>
-                    </ul>
-
-                    <div class="callout callout-info">
-                        <h4>2030 Vision</h4>
-                        <p>By 2030, quantum computers won't replace classical AI, but will enhance it for specific tasks: optimization, simulation, cryptography. Hybrid quantum-classical systems become standard for certain enterprise applications. Quantum ML moves from research to production.</p>
-                    </div>
-                
-        </section>
-        
 
             <!-- Related Guides -->
             <section class="related-guides">
                 <h2>Related Guides</h2>
                 <div class="guides-grid">
-                    
+
     <div class="guide-card">
         <h4>AI Networking &amp; Infrastructure Tools Guide 2026</h4>
         <p>What AI really does in a network in 2026: HPE Mist, Cisco Catalyst Center, Datadog, FortiAIOps, Ansible and NDR. Licensing, defaults and a safe rollout.</p>
@@ -550,7 +337,12 @@ print(counts)  # Output: {'0': ~500, '1': ~500}
         <p>A practical 2026 guide to AI security tools: which category fits which gap, what to buy first, pricing units, pilot plan, safe automation and AI agent risks.</p>
         <a href="ai-cybersecurity-complete-guide.html" class="btn-link">Read Guide →</a>
     </div>
-    
+    <div class="guide-card">
+        <h4>All AI Quantum Reviews</h4>
+        <p>IBM Quantum, Amazon Braket, Azure Quantum, IonQ, D-Wave Leap and more.</p>
+        <a href="../categories/ai-quantum.html" class="btn-link">Read →</a>
+    </div>
+
                 </div>
             </section>
         </article>
