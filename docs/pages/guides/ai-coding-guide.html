@@ -15,9 +15,9 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete guide to AI coding tools in 2025. Master GitHub Copilot, Cursor, Claude Code, and other AI pair programming assistants.">
-    <meta name="keywords" content="AI coding guide, GitHub Copilot tutorial, Cursor guide, AI programming, how to code with AI">
-    <title>The Complete AI Coding Assistant Guide 2025 | TechVernia</title>
+    <meta name="description" content="How to choose and start with an AI coding assistant in 2026: completion, AI editors and agents, December 2026 prices, secrets, licensing, review and team rollout.">
+    <meta name="keywords" content="AI coding assistant, GitHub Copilot, Claude Code, OpenAI Codex, Grok Build, Kiro, Antigravity, coding agents">
+    <title>AI Coding Assistants Guide 2026: Choose and Start Safely | TechVernia</title>
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/guides-reviews.css">
 
@@ -296,10 +296,10 @@
 
             <span class="section-badge">Complete Guide</span>
             <h1 style="font-size: var(--text-5xl); font-weight: 800; margin: var(--space-lg) 0;">
-                The Complete AI Coding Assistant Guide 2025
+                AI Coding Assistants Guide 2026: Choose and Start Safely
             </h1>
             <p style="font-size: var(--text-lg); color: var(--text-secondary); max-width: 700px; margin: 0 auto;">
-                Master GitHub Copilot, Cursor, Claude Code, DeepSeek Coder, and Windsurf. Code 10x faster with AI pair programming.
+                Completion, AI editors and coding agents: what each one does, what it costs as of December 2026, and how to adopt one without risking your code.<br><span style="font-size: var(--text-sm);">Updated December 11, 2026 &middot; 12 min read</span>
             </p>
         </div>
     </section>
@@ -310,688 +310,265 @@
         <div class="toc">
             <h3><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Table of Contents</h3>
             <ul>
-                <li><a href="#introduction">1. Introduction to AI Coding Assistants</a></li>
-                <li><a href="#comparison">2. Top AI Coding Tools Compared</a></li>
-                <li><a href="#setup">3. Setup & Installation</a></li>
-                <li><a href="#copilot">4. Mastering GitHub Copilot</a></li>
-                <li><a href="#cursor">5. Cursor AI IDE Deep Dive</a></li>
-                <li><a href="#techniques">6. Advanced Coding Techniques</a></li>
-                <li><a href="#workflows">7. Optimal Workflows</a></li>
-                <li><a href="#pitfalls">8. Common Pitfalls & Solutions</a></li>
-                <li><a href="#future">9. The Future of AI-Assisted Coding</a></li>
+                <li><a href="#introduction">1. Three Kinds of Coding Assistant</a></li>
+                <li><a href="#categories">2. What Each Category Does and Does Not Do</a></li>
+                <li><a href="#market">3. Who Owns What in December 2026</a></li>
+                <li><a href="#choosing">4. How to Choose</a></li>
+                <li><a href="#pricing">5. How the Tools Are Billed</a></li>
+                <li><a href="#first-week">6. Your First Week</a></li>
+                <li><a href="#security">7. Code Security and Secrets</a></li>
+                <li><a href="#licensing">8. Licenses and Code Ownership</a></li>
+                <li><a href="#review">9. Human Review and Tests</a></li>
+                <li><a href="#team">10. Rolling Out to a Team</a></li>
+                <li><a href="#faq">11. FAQ</a></li>
             </ul>
         </div>
 
         <!-- Section 1 -->
         <div class="guide-section" id="introduction">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span> Introduction to AI Coding Assistants</h2>
-
-            <h3>What Are AI Coding Assistants?</h3>
-            <p>
-                AI coding assistants are tools that use large language models to help developers write code faster and more efficiently. They can:
-            </p>
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span> Three Kinds of Coding Assistant</h2>
+            <p>"AI coding assistant" now covers products that behave very differently. Before comparing brands, decide which of these three you actually want, because the price, the risk and the amount of review work follow from that choice.</p>
             <ul>
-                <li>Autocomplete code as you type (inline suggestions)</li>
-                <li>Generate entire functions from comments</li>
-                <li>Explain complex code in plain English</li>
-                <li>Debug errors and suggest fixes</li>
-                <li>Convert code between programming languages</li>
-                <li>Write tests and documentation</li>
-                <li>Refactor code for better performance</li>
+                <li><strong>Completion in your editor.</strong> The tool proposes the next line or block while you type, and you accept it with a key. You stay in control of every change. This is the oldest and least risky form.</li>
+                <li><strong>An AI editor or chat inside the IDE.</strong> You describe a change, the tool edits one or several files and shows you a diff to accept or reject. It reads more of your project than completion does.</li>
+                <li><strong>A coding agent.</strong> You give a task, and the agent plans it, edits files, runs commands and tests, and may open a pull request on its own. Some agents run in your terminal, others in a cloud sandbox while you do something else.</li>
             </ul>
-
-            <h3>How They Work</h3>
-            <p>Modern AI coding tools use:</p>
-            <ul>
-                <li><strong>Code-Specific LLMs:</strong> Trained on billions of lines of code (GitHub, StackOverflow, docs)</li>
-                <li><strong>Context Awareness:</strong> Analyze your open files, project structure, dependencies</li>
-                <li><strong>Retrieval Augmented Generation (RAG):</strong> Search your codebase for relevant examples</li>
-                <li><strong>Multi-File Understanding:</strong> Track relationships across your entire project</li>
-            </ul>
-
-            <h3>Why Use AI Coding Assistants?</h3>
-            <ul>
-                <li><strong>Speed:</strong> 30-55% faster coding (GitHub data)</li>
-                <li><strong>Boilerplate:</strong> Eliminate repetitive code</li>
-                <li><strong>Learning:</strong> Discover new APIs and patterns</li>
-                <li><strong>Focus:</strong> Spend time on architecture, not syntax</li>
-                <li><strong>Consistency:</strong> Maintain coding standards</li>
-            </ul>
-
+            <p>Most vendors now sell all three in one subscription. GitHub Copilot, for example, offers completions in the editor, chat, and a cloud agent that works in the background and can open a pull request. The question is less "which product" than "how much autonomy do I give it, and on which code?"</p>
             <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Reality Check:</strong> AI assistants don't replace developers. They're "co-pilots" that handle routine tasks, letting you focus on creative problem-solving and system design.
+                <strong>Who this guide is for:</strong> developers, team leads and IT managers who want to pick a tool and start safely. For a deeper technical comparison of models, completion tuning, review prompts and CI/CD workflows, read our <a href="ai-coding-guide-pro.html">AI Coding Guide for Professionals</a>.
             </div>
         </div>
 
         <!-- Section 2 -->
-        <div class="guide-section" id="comparison">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span> Top AI Coding Tools Compared</h2>
-
+        <div class="guide-section" id="categories">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></span> What Each Category Does and Does Not Do</h2>
             <table class="comparison-table">
                 <thead>
                     <tr>
-                        <th>Tool</th>
-                        <th>Type</th>
-                        <th>Best For</th>
-                        <th>Price</th>
-                        <th>IDE Support</th>
-                        <th>Model</th>
+                        <th>Category</th>
+                        <th>Examples (December 2026)</th>
+                        <th>Good at</th>
+                        <th>Does not do</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>GitHub Copilot</strong></td>
-                        <td>Extension</td>
-                        <td>General coding, most languages</td>
-                        <td>$10-19/mo</td>
-                        <td>VS Code, JetBrains, Vim</td>
-                        <td>GPT-5.6 / Claude</td>
+                        <td><strong>Editor completion</strong></td>
+                        <td>GitHub Copilot, JetBrains AI, Tabnine</td>
+                        <td>Boilerplate, repetitive patterns, finishing a function you have started</td>
+                        <td>Understand why the code exists, or check that the result runs</td>
                     </tr>
                     <tr>
-                        <td><strong>Cursor</strong></td>
-                        <td>IDE</td>
-                        <td>AI-first development</td>
-                        <td>Free / $20/mo</td>
-                        <td>Standalone (VS Code fork)</td>
-                        <td>GPT-5.6, Claude, custom</td>
+                        <td><strong>AI editor / IDE chat</strong></td>
+                        <td>Grok Build (formerly Cursor), Devin Desktop (formerly Windsurf), Kiro, Copilot Chat</td>
+                        <td>Multi-file edits you review as a diff, explaining unfamiliar code</td>
+                        <td>Know your business rules unless you write them down</td>
                     </tr>
                     <tr>
-                        <td><strong>Windsurf</strong></td>
-                        <td>IDE</td>
-                        <td>Flow state, free forever</td>
-                        <td>Free</td>
-                        <td>Standalone (VS Code compatible)</td>
-                        <td>Cascade AI</td>
+                        <td><strong>Terminal agent</strong></td>
+                        <td>Claude Code, OpenAI Codex CLI, Antigravity CLI, open-source tools such as Aider</td>
+                        <td>Running tests, fixing what fails, repetitive changes across a repository</td>
+                        <td>Stay safe by default if you grant it broad permissions</td>
                     </tr>
                     <tr>
-                        <td><strong>DeepSeek Coder</strong></td>
-                        <td>Extension/API</td>
-                        <td>Cost-effective, open-source</td>
-                        <td>$0.14/1M tokens</td>
-                        <td>VS Code, API</td>
-                        <td>DeepSeek-Coder V2</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Codeium</strong></td>
-                        <td>Extension</td>
-                        <td>Free alternative to Copilot</td>
-                        <td>Free / $12/mo</td>
-                        <td>40+ IDEs</td>
-                        <td>Proprietary</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Tabnine</strong></td>
-                        <td>Extension</td>
-                        <td>Privacy-focused, on-prem</td>
-                        <td>Free / $12/mo</td>
-                        <td>20+ IDEs</td>
-                        <td>Custom models</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Amazon CodeWhisperer</strong></td>
-                        <td>Extension</td>
-                        <td>AWS development</td>
-                        <td>Free / $19/mo</td>
-                        <td>VS Code, JetBrains</td>
-                        <td>Amazon custom</td>
+                        <td><strong>Cloud agent</strong></td>
+                        <td>Copilot cloud agent, Codex in ChatGPT, Claude Code on the web, Devin</td>
+                        <td>Well-defined tickets done in the background, delivered as a pull request</td>
+                        <td>Replace the reviewer: the pull request still needs a human</td>
                     </tr>
                 </tbody>
             </table>
-
-            <h3>Quick Recommendations</h3>
-            <ul>
-                <li><strong>Beginners:</strong> GitHub Copilot (easiest to start)</li>
-                <li><strong>Professional Developers:</strong> Cursor or Copilot + Chat</li>
-                <li><strong>Budget-Conscious:</strong> Windsurf (free) or DeepSeek Coder</li>
-                <li><strong>Enterprise/Privacy:</strong> Tabnine or CodeWhisperer</li>
-                <li><strong>Explorers:</strong> Try Cursor for a week, then decide</li>
-            </ul>
         </div>
 
         <!-- Section 3 -->
-        <div class="guide-section" id="setup">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></span> Setup & Installation</h2>
-
-            <h3>GitHub Copilot Setup (VS Code)</h3>
-            <ol>
-                <li><strong>Sign up:</strong> Visit github.com/features/copilot</li>
-                <li><strong>Install Extension:</strong>
-                    <ul>
-                        <li>Open VS Code</li>
-                        <li>Go to Extensions (<span class="keyboard-shortcut">Ctrl+Shift+X</span>)</li>
-                        <li>Search "GitHub Copilot"</li>
-                        <li>Click Install</li>
-                    </ul>
-                </li>
-                <li><strong>Authenticate:</strong> Sign in with GitHub when prompted</li>
-                <li><strong>Enable Copilot Chat:</strong> Install "GitHub Copilot Chat" extension</li>
-            </ol>
-
-            <h3>Cursor IDE Setup</h3>
-            <ol>
-                <li><strong>Download:</strong> cursor.sh</li>
-                <li><strong>Install:</strong> Run the installer for your OS</li>
-                <li><strong>Import Settings:</strong> Cursor can import your VS Code extensions/settings</li>
-                <li><strong>Configure API:</strong> Add OpenAI or Anthropic API key in Settings</li>
-            </ol>
-
-            <h3>Windsurf IDE Setup</h3>
-            <ol>
-                <li><strong>Download:</strong> codeium.com/windsurf</li>
-                <li><strong>Install:</strong> No API key needed - completely free</li>
-                <li><strong>Migrate:</strong> Import VS Code extensions automatically</li>
-            </ol>
-
-            <h3>Essential Keyboard Shortcuts</h3>
-            <p><strong>GitHub Copilot:</strong></p>
+        <div class="guide-section" id="market">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> Who Owns What in December 2026</h2>
+            <p>The market changed a lot during 2026. Tutorials written a year ago often name products that have been renamed, sold or retired. Check this list before you follow one.</p>
             <ul>
-                <li><span class="keyboard-shortcut">Tab</span> - Accept suggestion</li>
-                <li><span class="keyboard-shortcut">Esc</span> - Dismiss suggestion</li>
-                <li><span class="keyboard-shortcut">Alt+]</span> - Next suggestion</li>
-                <li><span class="keyboard-shortcut">Alt+[</span> - Previous suggestion</li>
-                <li><span class="keyboard-shortcut">Ctrl+Enter</span> - Open Copilot panel (10 suggestions)</li>
-                <li><span class="keyboard-shortcut">Ctrl+I</span> - Inline chat</li>
+                <li><strong>Cursor is now Grok Build.</strong> SpaceX completed its acquisition of Cursor in August 2026, and on November 30, 2026 the Cursor desktop app was renamed Grok Build. The announcement says the core app is unchanged; cursor.com/pricing now redirects to Grok's pricing page. See our article on <a href="../blog/spacex-cursor-acquisition-60-billion-2026.html">the SpaceX purchase of Cursor</a>.</li>
+                <li><strong>Windsurf is now Devin Desktop.</strong> Cognition, the company behind the Devin agent, bought Windsurf in 2025. Its FAQ now calls Devin Desktop "the new name for Windsurf", and windsurf.com redirects to devin.ai.</li>
+                <li><strong>Amazon Q Developer is being retired in favor of Kiro.</strong> AWS states that the Q Developer IDE plugins reach end of support on April 30, 2027 and points users to Kiro. CodeWhisperer, the older name, was folded into Q Developer earlier.</li>
+                <li><strong>Gemini Code Assist is being replaced by Antigravity.</strong> Since June 18, 2026, the free individual tier and the Google AI Pro and Ultra tiers no longer serve the Code Assist IDE extensions or Gemini CLI; Google directs those users to Antigravity. New Standard and Enterprise subscriptions stopped on October 9, 2026, and annual renewals end on January 31, 2027.</li>
+                <li><strong>Tabnine belongs to Tricentis.</strong> Tricentis announced the acquisition on July 30, 2026. Tabnine's pricing page now sends visitors to a Tricentis contact form.</li>
             </ul>
-
-            <p><strong>Cursor:</strong></p>
-            <ul>
-                <li><span class="keyboard-shortcut">Cmd+K</span> - AI edit command</li>
-                <li><span class="keyboard-shortcut">Cmd+L</span> - Open chat</li>
-                <li><span class="keyboard-shortcut">Cmd+Shift+L</span> - Composer (multi-file edit)</li>
-            </ul>
-
-            <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Pro Tip:</strong> Spend 30 minutes learning keyboard shortcuts. They'll save hours over the lifetime of using AI coding tools.
+            <div class="warning-box">
+                <strong>Why it matters:</strong> an acquisition can change which models you may use, where your code is processed and what your contract says. Before you sign for a year, ask the vendor in writing which model providers process your code and what happens to your plan if the product is renamed or merged again.
             </div>
         </div>
 
         <!-- Section 4 -->
-        <div class="guide-section" id="copilot">
-            <h2><span class="icon-emoji">🚁</span> Mastering GitHub Copilot</h2>
-
-            <h3>1. Inline Completions</h3>
-            <p>Copilot suggests code as you type. Best practices:</p>
-
-            <div class="code-block">
-// <svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Bad: Vague comment
-// calculate
-
-// <svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Good: Specific comment
-// Calculate compound interest with principal, rate, time in years
-function calculateCompoundInterest(principal, rate, years) {
-    // Copilot will suggest: return principal * Math.pow(1 + rate, years);
-}
-            </div>
-
-            <h3>2. Function Generation from Comments</h3>
-            <div class="code-block">
-// Function to validate email address using regex
-// Returns true if valid, false otherwise
-function validateEmail(email) {
-    // Copilot generates the regex and validation logic
-}
-
-// Function to debounce a callback with specified delay
-// Returns a debounced version of the function
-function debounce(callback, delay) {
-    // Copilot generates complete debounce implementation
-}
-            </div>
-
-            <h3>3. Test Generation</h3>
-            <div class="code-block">
-// Given this function:
-function isPrime(n) {
-    if (n <= 1) return false;
-    for (let i = 2; i * i <= n; i++) {
-        if (n % i === 0) return false;
-    }
-    return true;
-}
-
-// Write a comment to generate tests:
-// Test isPrime function with jest
-describe('isPrime', () => {
-    // Copilot will generate comprehensive test cases
-});
-            </div>
-
-            <h3>4. Copilot Chat Commands</h3>
-            <p>Use Copilot Chat (<span class="keyboard-shortcut">Ctrl+I</span>) with these slash commands:</p>
-            <ul>
-                <li><strong>/explain</strong> - Explain selected code</li>
-                <li><strong>/fix</strong> - Suggest a fix for bugs</li>
-                <li><strong>/tests</strong> - Generate unit tests</li>
-                <li><strong>/doc</strong> - Add documentation</li>
-                <li><strong>/optimize</strong> - Improve performance</li>
-            </ul>
-
-            <div class="code-block">
-// Select complex code, then use /explain
-function memoize(fn) {
-    const cache = new Map();
-    return (...args) => {
-        const key = JSON.stringify(args);
-        if (cache.has(key)) return cache.get(key);
-        const result = fn(...args);
-        cache.set(key, result);
-        return result;
-    };
-}
-
-// Chat: "/explain what this memoize function does"
-// Copilot explains memoization, caching, and performance benefits
-            </div>
-
-            <h3>5. Multi-File Context</h3>
-            <p>Copilot analyzes related files. Example:</p>
-            <div class="code-block">
-// File: user.model.js
-export class User {
-    constructor(name, email, role) {
-        this.name = name;
-        this.email = email;
-        this.role = role;
-    }
-}
-
-// File: user.service.js
-import { User } from './user.model.js';
-
-// Function to create a new user with validation
-// Copilot knows the User class structure and suggests:
-export function createUser(name, email, role) {
-    // Validation logic matching User constructor
-    return new User(name, email, role);
-}
-            </div>
+        <div class="guide-section" id="choosing">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> How to Choose</h2>
+            <p>Answer these five questions in order. They narrow the list faster than any feature table.</p>
+            <ol>
+                <li><strong>Where does your team already work?</strong> If everyone uses JetBrains IDEs, start with JetBrains AI or a plugin that runs there. If your code lives on GitHub, Copilot fits into pull requests and issues without new accounts.</li>
+                <li><strong>How much autonomy do you want?</strong> Completion and chat only, or an agent that runs commands? If the answer is "agents", you need sandboxing and permission rules (see section 7) before you need features.</li>
+                <li><strong>Where may your code go?</strong> Some companies cannot send source code to a public cloud service at all. Then the shortlist is tools that offer private cloud, on-premises or air-gapped deployment, or that can use your own model endpoint. Tricentis describes Tabnine's context engine as deployable on-premises, in a private VPC or fully air-gapped.</li>
+                <li><strong>Which cloud and identity provider do you use?</strong> Kiro fits AWS shops, Antigravity and Gemini Enterprise fit Google Cloud, and Copilot Business fits organizations already managed in GitHub.</li>
+                <li><strong>What do you already pay for?</strong> Claude Code is included in paid Claude plans and Codex in ChatGPT plans. If your team already has one of these subscriptions for other work, try the bundled tool before buying a new one.</li>
+            </ol>
+            <p>Then run a two-week trial with two tools at most, on real tickets, and compare what matters to you: how many changes were accepted after review, how long review took, and what broke.</p>
         </div>
 
         <!-- Section 5 -->
-        <div class="guide-section" id="cursor">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> Cursor AI IDE Deep Dive</h2>
-
-            <h3>Why Cursor?</h3>
-            <p>Cursor is built AI-first, offering features beyond Copilot:</p>
-            <ul>
-                <li><strong>Cmd+K:</strong> Inline AI editing within your file</li>
-                <li><strong>Composer:</strong> Multi-file editing with one prompt</li>
-                <li><strong>Codebase Indexing:</strong> Semantic search across your entire project</li>
-                <li><strong>AI-Powered Debugging:</strong> Explain errors in context</li>
-                <li><strong>Custom Models:</strong> Use GPT-5.6, Claude, or bring your own</li>
-            </ul>
-
-            <h3>1. Cmd+K: Inline Editing</h3>
-            <div class="code-block">
-// Select code, press Cmd+K, type instructions:
-
-// Before:
-function fetchUser(id) {
-    return fetch(`/api/user/${id}`).then(r => r.json());
-}
-
-// Instruction: "Add error handling with try/catch"
-// After:
-async function fetchUser(id) {
-    try {
-        const response = await fetch(`/api/user/${id}`);
-        if (!response.ok) throw new Error('User not found');
-        return await response.json();
-    } catch (error) {
-        console.error('Error fetching user:', error);
-        throw error;
-    }
-}
-            </div>
-
-            <h3>2. Composer: Multi-File Edits</h3>
-            <p>Cmd+Shift+L opens Composer. Example prompt:</p>
-            <div class="code-block">
-"Add authentication middleware to all routes in routes/.
-Create auth.middleware.js with JWT verification.
-Update routes/users.js and routes/posts.js to use the middleware."
-
-// Cursor edits multiple files:
-// - Creates auth.middleware.js
-// - Updates routes/users.js
-// - Updates routes/posts.js
-// All with consistent implementation
-            </div>
-
-            <h3>3. Chat with Codebase</h3>
-            <div class="code-block">
-// Ask Cursor about your project:
-"Where is user authentication handled?"
-"Show me all API endpoints that return user data"
-"Find functions that interact with the database"
-
-// Cursor searches semantically and shows relevant code
-            </div>
-
-            <h3>4. AI-Powered Debugging</h3>
-            <div class="code-block">
-// When you get an error:
-TypeError: Cannot read property 'map' of undefined
-    at UserList.render (UserList.jsx:25)
-
-// Click the error, ask Cursor:
-"Why is this happening and how do I fix it?"
-
-// Cursor analyzes the code and suggests:
-"The 'users' prop is undefined. Add a default prop or null check:
-const { users = [] } = this.props;
-"
-            </div>
-
-            <h3>5. Custom Rules (.cursorrules)</h3>
-            <p>Create a <code>.cursorrules</code> file in your project root:</p>
-            <div class="code-block">
-// .cursorrules
-- Use TypeScript for all new files
-- Follow Airbnb style guide
-- Always add JSDoc comments for functions
-- Prefer functional components over class components in React
-- Use Tailwind CSS for styling
-- Write tests with Vitest, not Jest
-            </div>
-
+        <div class="guide-section" id="pricing">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></span> How the Tools Are Billed</h2>
+            <p>Nearly every vendor has moved from "unlimited for a flat fee" to a monthly allowance of usage, counted in credits or requests, with extra usage billed on top. Agents consume far more than completion, so the same seat can cost very different amounts depending on how it is used. Prices below are public list prices as of December 2026, in US dollars; taxes and negotiated contracts differ.</p>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Tool</th>
+                        <th>Individual plans</th>
+                        <th>Team / company plans</th>
+                        <th>How usage is counted</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong><a href="../reviews/coding/github-copilot.html">GitHub Copilot</a></strong></td>
+                        <td>Free (2,000 completions a month, limited chat), Pro $10, Pro+ $39, Max $100 per month</td>
+                        <td>Business $19 and Enterprise $39 per user per month (Enterprise requires GitHub Enterprise Cloud)</td>
+                        <td>AI credits (1 credit = $0.01); completions do not use credits on Business and Enterprise</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Claude Code</strong></td>
+                        <td>Not in Free; included in Pro ($20 monthly, or $17 a month billed annually), Max from $100</td>
+                        <td>Team standard seat $25 monthly ($20 annually), premium seat $125 ($100); Enterprise $20 per seat plus usage at API rates, 20-seat minimum</td>
+                        <td>Usage limits per plan; API key billing also possible</td>
+                    </tr>
+                    <tr>
+                        <td><strong><a href="../reviews/coding/openai-codex.html">OpenAI Codex</a></strong></td>
+                        <td>Limited on Free; Go $8, Plus $20, Pro from $100 per month</td>
+                        <td>Business $25 per user monthly, or $20 billed annually; Enterprise on request</td>
+                        <td>Shared ChatGPT limits; extra credits can be bought</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Grok Build</strong> (formerly Cursor)</td>
+                        <td>Free, Plus $8, Premium $30, Super $100, Ultra $200 per month</td>
+                        <td>Check with SpaceXAI sales</td>
+                        <td>Usage tiers; third-party models billed separately</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Devin / Devin Desktop</strong> (formerly Windsurf)</td>
+                        <td>Free, Pro $20, Max $200 per month</td>
+                        <td>Teams $80 per month flat (up to 100 members); Enterprise on request</td>
+                        <td>Plan allowances; confirm what each plan includes for the desktop editor</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kiro</strong> (AWS)</td>
+                        <td>Free (50 credits), Pro $20, Pro+ $40, Pro Max $100, Power $200 per month</td>
+                        <td>$20 per seat per month with 500 pooled credits per seat</td>
+                        <td>Extra credits at $0.04 each</td>
+                    </tr>
+                    <tr>
+                        <td><strong><a href="../reviews/coding/google-antigravity.html">Google Antigravity</a></strong></td>
+                        <td>Free individual tier with a weekly quota; higher quotas through Google AI Pro or Ultra</td>
+                        <td>Through Google Cloud: pay-as-you-go, or Gemini Enterprise plans from $30 per seat per month</td>
+                        <td>Agent quotas; optional AI credit overages</td>
+                    </tr>
+                    <tr>
+                        <td><strong>JetBrains AI</strong></td>
+                        <td>AI Free (3 credits per 30 days), then AI Pro and AI Ultimate</td>
+                        <td>AI Enterprise for organizations</td>
+                        <td>AI credits (1 credit = $1); JetBrains documentation shows two sets of prices, so confirm in the JetBrains store</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tabnine</strong> (Tricentis)</td>
+                        <td colspan="2">Price on request through Tricentis</td>
+                        <td>Contract-based</td>
+                    </tr>
+                </tbody>
+            </table>
             <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Cursor Power User Tip:</strong> Use <span class="keyboard-shortcut">@</span> in chat to reference specific files: "@components/Header.tsx how can I optimize this?"
+                <strong>Budget rule:</strong> set a spending cap per user or per organization before the trial starts. GitHub, for example, lets you set a dollar budget for extra Copilot usage and sends alerts at 75%, 90% and 100%. Review the first month's bill by user: a few heavy agent users usually explain most of the overage.
             </div>
         </div>
 
         <!-- Section 6 -->
-        <div class="guide-section" id="techniques">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3v9l-6 6a3 3 0 1 0 4.24 4.24L13 16.5V3"/><path d="M9 3h6v6"/><path d="M11 19.5L18.5 12"/></svg></span> Advanced Coding Techniques</h2>
-
-            <h3>1. Test-Driven Development (TDD) with AI</h3>
+        <div class="guide-section" id="first-week">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></span> Your First Week</h2>
+            <p>A good start is mostly about context and limits, not about clever prompts.</p>
+            <ol>
+                <li><strong>Start on a copy, in a branch.</strong> Use a non-critical repository or a fresh branch, with a clean git state, so you can throw away anything you do not like.</li>
+                <li><strong>Write a project instruction file.</strong> Most tools read a Markdown file at the root of the repository: <code>CLAUDE.md</code> for Claude Code, <code>AGENTS.md</code> for several agents (Claude Code can read it too), or the tool's own rules file. Put the build command, the test command, the code style, and the folders the tool must not touch.</li>
+                <li><strong>Keep the default permissions at first.</strong> Let the tool ask before it edits files or runs commands. Loosen rules one command at a time, for commands you would run yourself without thinking (tests, linters).</li>
+                <li><strong>Give tasks that can be checked.</strong> "Make this test pass" is better than "improve this module".</li>
+                <li><strong>Read every diff.</strong> In the first week, that is how you learn where the tool is reliable and where it guesses.</li>
+            </ol>
+            <h3>A first task, written well</h3>
             <div class="code-block">
-// Step 1: Write the test first
-test('should calculate cart total with tax', () => {
-    const cart = [
-        { price: 10, quantity: 2 },
-        { price: 5, quantity: 3 }
-    ];
-    expect(calculateTotal(cart, 0.1)).toBe(38.5); // 35 + 10% tax
-});
+Weak:   "Add validation to the signup form."
 
-// Step 2: Let AI generate the implementation
-// Comment: "Implement calculateTotal to pass this test"
-function calculateTotal(items, taxRate) {
-    // AI generates implementation based on test
-}
+Better: "In src/signup/, add server-side validation for the email
+         and password fields. Rules: email must be valid, password
+         at least 12 characters. Reuse the validator in
+         src/lib/validate.ts. Add unit tests next to the existing
+         ones and run `npm test`. Do not change the database schema.
+         Show me the plan before editing."
             </div>
-
-            <h3>2. Refactoring Legacy Code</h3>
-            <div class="code-block">
-// Select messy legacy code
-// Ask: "Refactor this to modern ES6+ with better naming"
-
-// Before:
-var x = function(a, b) {
-    var c = 0;
-    for(var i = 0; i < a.length; i++) {
-        c = c + a[i] * b[i];
-    }
-    return c;
-}
-
-// After (AI refactored):
-const calculateDotProduct = (vectorA, vectorB) => {
-    return vectorA.reduce((sum, value, index) =>
-        sum + value * vectorB[index], 0
-    );
-}
-            </div>
-
-            <h3>3. API Integration Pattern</h3>
-            <div class="code-block">
-// 1. Show AI the API documentation
-// 2. Ask it to generate the integration
-
-// Prompt: "Create a class to interact with Stripe API for payments"
-
-class StripePaymentService {
-    constructor(apiKey) {
-        this.stripe = require('stripe')(apiKey);
-    }
-
-    async createPaymentIntent(amount, currency = 'usd') {
-        // AI generates Stripe-specific logic
-    }
-
-    async confirmPayment(paymentIntentId) {
-        // AI follows Stripe patterns
-    }
-}
-            </div>
-
-            <h3>4. Code Translation</h3>
-            <div class="code-block">
-# Python code
-def fibonacci(n):
-    if n <= 1:
-        return n
-    return fibonacci(n-1) + fibonacci(n-2)
-
-// Prompt: "Convert this Python function to JavaScript with memoization"
-
-// AI generates:
-const fibonacci = (() => {
-    const cache = {};
-    return function fib(n) {
-        if (n <= 1) return n;
-        if (cache[n]) return cache[n];
-        cache[n] = fib(n - 1) + fib(n - 2);
-        return cache[n];
-    };
-})();
-            </div>
-
-            <h3>5. Documentation Generation</h3>
-            <div class="code-block">
-// Select function, ask: "Add comprehensive JSDoc"
-
-/**
- * Calculates the Levenshtein distance between two strings
- * @param {string} str1 - First string to compare
- * @param {string} str2 - Second string to compare
- * @returns {number} The minimum number of edits needed
- * @example
- * levenshteinDistance('kitten', 'sitting') // returns 3
- */
-function levenshteinDistance(str1, str2) {
-    // ... implementation
-}
-            </div>
+            <p>It names the files, the rules, the code to reuse, the command that proves success and the limit not to cross. Asking for a plan first lets you correct the approach before any file changes.</p>
         </div>
 
         <!-- Section 7 -->
-        <div class="guide-section" id="workflows">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> Optimal Workflows</h2>
-
-            <h3>Workflow 1: Feature Development</h3>
-            <ol>
-                <li><strong>Plan:</strong> Use AI chat to brainstorm architecture
-                    <div class="code-block">"I need to add real-time notifications. Suggest the best architecture for a Node.js/React app"</div>
-                </li>
-                <li><strong>Scaffold:</strong> Generate boilerplate
-                    <div class="code-block">"Create a NotificationService class with WebSocket support"</div>
-                </li>
-                <li><strong>Implement:</strong> Use inline completions for logic</li>
-                <li><strong>Test:</strong> Generate unit tests
-                    <div class="code-block">"/tests for NotificationService"</div>
-                </li>
-                <li><strong>Document:</strong> Add comments and README
-                    <div class="code-block">"Add JSDoc and create NOTIFICATION.md explaining how to use this service"</div>
-                </li>
-            </ol>
-
-            <h3>Workflow 2: Bug Fixing</h3>
-            <ol>
-                <li><strong>Reproduce:</strong> Copy error message to AI chat</li>
-                <li><strong>Analyze:</strong> Ask AI to explain the error</li>
-                <li><strong>Fix:</strong> Use <code>/fix</code> or Cmd+K with error context</li>
-                <li><strong>Verify:</strong> Generate regression tests</li>
-                <li><strong>Prevent:</strong> Ask AI for similar potential issues</li>
-            </ol>
-
-            <h3>Workflow 3: Code Review</h3>
-            <ol>
-                <li><strong>Select changed files</strong></li>
-                <li><strong>Ask AI:</strong>
-                    <div class="code-block">"Review this code for:
-- Security vulnerabilities
-- Performance issues
-- Code smell
-- Best practice violations"</div>
-                </li>
-                <li><strong>Apply suggestions</strong> using Cmd+K inline edits</li>
-            </ol>
-
-            <h3>Workflow 4: Learning New Tech</h3>
-            <div class="code-block">
-// Example: Learning GraphQL
-
-// Step 1: "Explain GraphQL basics and when to use it"
-// Step 2: "Create a simple GraphQL schema for a blog"
-// Step 3: "Implement resolvers for posts and authors"
-// Step 4: "Add mutations for creating posts"
-// Step 5: "Write integration tests with Apollo"
-            </div>
-
-            <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Productivity Hack:</strong> Create code snippets for common AI prompts. Example snippet <code>aitest</code> expands to: "Write comprehensive unit tests for this function using Jest with edge cases"
-            </div>
+        <div class="guide-section" id="security">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span> Code Security and Secrets</h2>
+            <p>Two risks are different in kind. Generated code can contain the same bugs a human would write, such as injection or missing authorization checks. Agents add a second risk: they run commands with your permissions, and they read text that an attacker may control.</p>
+            <ul>
+                <li><strong>Keep secrets out of the context.</strong> Do not paste API keys, tokens or customer data into a chat. Keep <code>.env</code> files out of the repository and tell the tool not to read them.</li>
+                <li><strong>Block secrets at push time.</strong> On GitHub, push protection stops a push that contains a recognized secret; it is on by default for your own pushes to public repositories, and private repositories need GitHub Secret Protection. Other platforms have equivalents.</li>
+                <li><strong>Treat untrusted repositories as untrusted input.</strong> Agents read configuration files, issues and README files. In 2026 researchers showed that a single line in a repository's <code>.git/config</code> could make several agents run attacker-supplied commands (our report on <a href="../blog/gitspawn-ai-coding-agents-rce-2026.html">GitSpawn</a> lists the affected tools). Open unknown code in a container or a disposable cloud sandbox, and update agents promptly.</li>
+                <li><strong>Limit what the agent can reach.</strong> No production credentials on the developer machine where an agent runs, read-only tokens where possible, and an allowlist of commands instead of "allow everything".</li>
+                <li><strong>Keep your usual scanners.</strong> Static analysis, dependency checks and secret scanning in CI apply to AI-written code exactly as to human code.</li>
+            </ul>
         </div>
 
         <!-- Section 8 -->
-        <div class="guide-section" id="pitfalls">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> Common Pitfalls & Solutions</h2>
-
-            <h3>Pitfall 1: Blindly Accepting Suggestions</h3>
-            <p><strong>Problem:</strong> AI-generated code may have bugs, security issues, or not match your architecture.</p>
-            <p><strong>Solution:</strong></p>
+        <div class="guide-section" id="licensing">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg></span> Licenses and Code Ownership</h2>
+            <p>This is not legal advice, but three points are worth knowing before code generated by an assistant ships in a product.</p>
             <ul>
-                <li>Always review AI suggestions</li>
-                <li>Run tests before committing</li>
-                <li>Use linters and static analysis</li>
-                <li>Ask AI to explain its reasoning</li>
+                <li><strong>Matches with public code are possible.</strong> GitHub explains that Copilot can produce code that matches public code; depending on your policy, such suggestions are blocked or shown with a reference to the matching code and any detected license. GitHub says matches occur in under 1% of inline suggestions. Choose the "block" or "show references" policy deliberately rather than leaving it to chance.</li>
+                <li><strong>Indemnity has conditions.</strong> Some business plans include protection against copyright claims. Microsoft's training material for Copilot Business and Enterprise states that the matching-public-code setting must be blocked for GitHub to assume that legal responsibility. Read the current terms of your own plan, and ask other vendors whether they offer anything comparable.</li>
+                <li><strong>Prompts alone do not make you the author.</strong> In its January 2025 report on copyrightability, the US Copyright Office concluded that prompts alone do not give users enough control to be the authors of AI output; human contributions such as selecting, arranging or modifying the output are judged case by case (<a href="https://www.copyright.gov/ai/" rel="noopener noreferrer" target="_blank">copyright.gov/ai</a>). Code that people design, review and rework remains the norm for anything you want to own clearly.</li>
             </ul>
-
-            <h3>Pitfall 2: Over-Reliance on AI</h3>
-            <p><strong>Problem:</strong> Not understanding the code you're committing.</p>
-            <p><strong>Solution:</strong></p>
-            <ul>
-                <li>Use <code>/explain</code> for complex suggestions</li>
-                <li>Manually write critical logic (auth, payments, security)</li>
-                <li>Treat AI as a junior developer to review, not senior to blindly trust</li>
-            </ul>
-
-            <h3>Pitfall 3: Vague Prompts</h3>
-            <div class="code-block">
-<svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Bad: "make this better"
-<svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Good: "refactor this to use async/await, add error handling, and improve variable names"
-
-<svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Bad: "fix"
-<svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Good: "this function throws 'cannot read property X of undefined' when data is null, add null check"
-            </div>
-
-            <h3>Pitfall 4: Ignoring Context</h3>
-            <p><strong>Problem:</strong> AI doesn't know your project structure or conventions.</p>
-            <p><strong>Solution:</strong></p>
-            <ul>
-                <li>Use .cursorrules or similar config files</li>
-                <li>Reference existing files: "@components/Button.tsx use this pattern"</li>
-                <li>Be explicit about frameworks, versions, style guides</li>
-            </ul>
-
-            <h3>Pitfall 5: Security Vulnerabilities</h3>
-            <p><strong>Problem:</strong> AI may suggest insecure code (SQL injection, XSS, etc.)</p>
-            <p><strong>Solution:</strong></p>
-            <ul>
-                <li>Always sanitize user input, even in AI code</li>
-                <li>Run security scanners (Snyk, SonarQube)</li>
-                <li>Ask AI: "Are there security issues with this code?"</li>
-                <li>Never commit secrets or API keys suggested by AI</li>
-            </ul>
-
-            <div class="warning-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Legal/Licensing:</strong> AI code may resemble existing open-source code. Check licenses and attribution requirements. GitHub Copilot has a "duplicate detection" feature - enable it.
-            </div>
+            <p>Also check the data terms: whether your code may be used to train models, how long prompts are kept, and in which region they are processed. Business plans usually differ from personal plans on these points.</p>
         </div>
 
         <!-- Section 9 -->
-        <div class="guide-section" id="future">
-            <h2><span class="icon-emoji">🔮</span> The Future of AI-Assisted Coding</h2>
-
-            <h3>2025-2026 Trends</h3>
-
-            <p><strong>1. Agentic AI Developers</strong></p>
+        <div class="guide-section" id="review">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span> Human Review and Tests</h2>
+            <p>Vendors say it themselves: GitHub's documentation for its cloud agent asks you to review and test the output before using it in production, and notes that session logs do not replace your own review. A few habits keep that review effective:</p>
             <ul>
-                <li>AI that autonomously implements features end-to-end</li>
-                <li>Self-debugging and self-testing code</li>
-                <li>Multi-file refactoring without human prompts</li>
+                <li><strong>Same rules as for a colleague.</strong> AI-written pull requests go through the same branch protection, required reviewers and CI checks. No direct pushes to the main branch.</li>
+                <li><strong>Small pull requests.</strong> Ask the agent to split work. A reviewer can check 200 lines carefully; 3,000 lines get skimmed.</li>
+                <li><strong>Tests written or checked by a human.</strong> If the same agent writes the code and the tests, the tests may simply confirm the bug. Write the key test cases yourself, or review the generated ones first.</li>
+                <li><strong>Extra care on sensitive code.</strong> Authentication, payments, cryptography, permissions and data deletion deserve a second human reviewer, whatever wrote the first version.</li>
             </ul>
-
-            <p><strong>2. Codebase-Specific Models</strong></p>
-            <ul>
-                <li>Train models on your company's codebase</li>
-                <li>Understand your architecture and patterns</li>
-                <li>Enforce team conventions automatically</li>
-            </ul>
-
-            <p><strong>3. Voice-Driven Coding</strong></p>
-            <ul>
-                <li>Speak features into existence</li>
-                <li>Pair programming with voice AI</li>
-                <li>Accessibility improvements for developers</li>
-            </ul>
-
-            <p><strong>4. AI-Powered Code Review</strong></p>
-            <ul>
-                <li>Automatic security vulnerability detection</li>
-                <li>Performance bottleneck identification</li>
-                <li>Architecture smell detection</li>
-            </ul>
-
-            <p><strong>5. Natural Language to App</strong></p>
-            <ul>
-                <li>"Build a todo app with React, Node.js, and MongoDB"</li>
-                <li>Complete full-stack apps from descriptions</li>
-                <li>Iterate with conversation: "add dark mode", "make it mobile-responsive"</li>
-            </ul>
-
-            <h3>Preparing for the AI-Augmented Future</h3>
-            <ol>
-                <li><strong>Focus on System Design:</strong> AI handles implementation, you design architecture</li>
-                <li><strong>Learn Prompt Engineering:</strong> Communication with AI is a core skill</li>
-                <li><strong>Embrace Testing:</strong> Automated tests verify AI code quality</li>
-                <li><strong>Understand, Don't Just Use:</strong> Know how code works, not just that it works</li>
-                <li><strong>Specialize in AI-Resistant Areas:</strong> Product vision, UX, novel algorithms</li>
-            </ol>
-
-            <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Career Advice:</strong> The future developer is a "technical architect" who uses AI to execute their vision. Invest in skills AI can't replicate: creativity, empathy, strategic thinking, and business understanding.
-            </div>
         </div>
 
-        <!-- Conclusion -->
-        <div class="guide-section">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span> Conclusion & Next Steps</h2>
-            <p>
-                AI coding assistants are transforming software development. Here's your action plan:
-            </p>
+        <!-- Section 10 -->
+        <div class="guide-section" id="team">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span> Rolling Out to a Team</h2>
             <ol>
-                <li><strong>Week 1:</strong> Install GitHub Copilot or Windsurf, learn keyboard shortcuts</li>
-                <li><strong>Week 2:</strong> Practice prompt engineering, generate 10 functions with AI</li>
-                <li><strong>Week 3:</strong> Try advanced features (chat, multi-file, debugging)</li>
-                <li><strong>Week 4:</strong> Experiment with Cursor or alternative tools</li>
-                <li><strong>Month 2+:</strong> Integrate into daily workflow, measure productivity gains</li>
+                <li><strong>Write a one-page policy.</strong> Approved tools and plans, which repositories are allowed, what must never be pasted, and who approves new agents or plugins.</li>
+                <li><strong>Use business accounts only.</strong> Personal subscriptions escape single sign-on, audit logs and data terms. Block them for company code.</li>
+                <li><strong>Start with volunteers.</strong> Five to ten developers on two or three repositories for a month, with a named owner who collects problems.</li>
+                <li><strong>Share the instruction files.</strong> Commit the project instruction file and permission settings to the repository, so every developer and every agent works from the same rules.</li>
+                <li><strong>Measure your own numbers.</strong> Compare cycle time, review time, reverted changes and incidents before and after, on the same teams. Vendor productivity figures come from other codebases.</li>
             </ol>
-            <p>
-                Remember: AI is a tool, not a replacement. The best developers combine human creativity with AI efficiency to build amazing software faster than ever before.
-            </p>
+        </div>
+
+        <!-- FAQ -->
+        <div class="guide-section" id="faq">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> Frequently Asked Questions</h2>
+            <h3>Is there a free AI coding assistant?</h3>
+            <p>Yes, with limits. As of December 2026, GitHub Copilot Free, Kiro Free, the Antigravity individual tier, JetBrains AI Free and limited Codex use on ChatGPT Free cost nothing. Free tiers cap usage and may use smaller models, and personal plans may have different data terms than business plans.</p>
+            <h3>Should a beginner start with an agent or with completion?</h3>
+            <p>With completion and chat. You learn more when you see each suggestion and decide whether to accept it. Move to an agent once you can judge its diffs quickly.</p>
+            <h3>Can I use my own API key instead of a subscription?</h3>
+            <p>Several tools allow it: Claude Code and Codex can be billed at API rates, and JetBrains documents an option to use AI Assistant with your own API keys or local models. You then pay per token, which is cheaper for light use and can be more expensive for heavy agent use.</p>
+            <h3>Do I need to rewrite my workflow if my tool was renamed?</h3>
+            <p>Usually not right away. Grok Build states that the core app is unchanged and that automations calling the <code>agent</code> command keep working, and AWS keeps Q Developer plugins supported until April 30, 2027. Plan the move, but do not rush it.</p>
         </div>
 
         <!-- CTA -->

@@ -15,9 +15,9 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete beginner's guide to AI tools in 2025. Start your AI journey with zero experience required.">
-    <meta name="keywords" content="AI for beginners, learn AI, AI tools tutorial, getting started with AI, AI basics">
-    <title>Complete Beginner's Guide to AI Tools 2025 | TechVernia</title>
+    <meta name="description" content="A plain-English 2026 guide to AI tools for beginners: what chatbots and image tools can and cannot do, how to choose, free vs paid plans, privacy settings and how to check answers.">
+    <meta name="keywords" content="AI for beginners, AI tools 2026, ChatGPT free vs paid, AI privacy settings, AI hallucinations, getting started with AI">
+    <title>Beginner's Guide to AI Tools 2026: Choose, Use, Stay Safe | TechVernia</title>
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/guides-reviews.css">
 
@@ -173,6 +173,28 @@
         .toc a:hover {
             color: var(--accent-primary);
         }
+        .table-wrap {
+            overflow-x: auto;
+            margin: var(--space-lg) 0;
+        }
+        .guide-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: var(--text-sm);
+        }
+        .guide-table th, .guide-table td {
+            border: 1px solid var(--border-color);
+            padding: var(--space-sm) var(--space-md);
+            text-align: left;
+            vertical-align: top;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .guide-table th {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            font-weight: 600;
+        }
         .icon-emoji {
             font-size: 1.5em;
         }
@@ -261,10 +283,13 @@
 
             <span class="section-badge">Perfect for Beginners</span>
             <h1 style="font-size: var(--text-5xl); font-weight: 800; margin: var(--space-lg) 0;">
-                Complete Beginner's Guide to AI Tools
+                Beginner's Guide to AI Tools 2026
             </h1>
             <p style="font-size: var(--text-lg); color: var(--text-secondary); max-width: 700px; margin: 0 auto;">
-                Start your AI journey today! No technical experience required. Learn how to use AI to boost productivity, creativity, and success.
+                What chatbots and image tools can and cannot do, how to pick one, what the free and paid plans include, and how to protect your data and check the answers. No technical background needed.
+            </p>
+            <p style="font-size: var(--text-sm); color: var(--text-secondary); margin-top: var(--space-md);">
+                Updated December 11, 2026 &middot; About 10 minutes read
             </p>
         </div>
     </section>
@@ -273,488 +298,275 @@
     <div class="guide-content">
         <!-- Table of Contents -->
         <div class="toc">
-            <h3><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Your Learning Path</h3>
+            <h3><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> In This Guide</h3>
             <ul>
-                <li><a href="#welcome">1. Welcome to the AI Revolution</a></li>
-                <li><a href="#what-is-ai">2. What is AI? (Explained Simply)</a></li>
-                <li><a href="#first-steps">3. Your First Steps with AI</a></li>
-                <li><a href="#essential-tools">4. Essential AI Tools for Beginners</a></li>
-                <li><a href="#practical-uses">5. Practical Uses for Everyday Life</a></li>
-                <li><a href="#free-tools">6. Best Free AI Tools to Start With</a></li>
-                <li><a href="#common-mistakes">7. Common Beginner Mistakes to Avoid</a></li>
-                <li><a href="#next-steps">8. What to Learn Next</a></li>
-                <li><a href="#resources">9. Free Resources & Community</a></li>
+                <li><a href="#what-it-is">1. The Four Kinds of AI Tools</a></li>
+                <li><a href="#strengths-limits">2. What They Do Well, and Where They Fail</a></li>
+                <li><a href="#choose">3. How to Choose Your First Tool</a></li>
+                <li><a href="#pricing">4. Free vs Paid, as of December 2026</a></li>
+                <li><a href="#privacy">5. Privacy: What Happens to What You Type</a></li>
+                <li><a href="#checking">6. How to Check an AI Answer</a></li>
+                <li><a href="#first-week">7. Your First Week, Step by Step</a></li>
+                <li><a href="#faq">8. FAQ</a></li>
             </ul>
         </div>
 
         <!-- Section 1 -->
-        <div class="guide-section" id="welcome">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg></span> Welcome to the AI Revolution</h2>
+        <div class="guide-section" id="what-it-is">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> The Four Kinds of AI Tools</h2>
 
             <p>
-                Congratulations on taking the first step into the world of AI! You're joining millions of people who are using artificial intelligence to work smarter, create better content, learn faster, and accomplish more in less time.
+                "AI tools" is a wide label. For someone starting out at the end of 2026, it usually means one of four kinds of product. Knowing which kind you need saves you from signing up for five services that do the same thing.
             </p>
 
-            <h3>Why This Guide is Different</h3>
             <ul>
-                <li><strong>Zero jargon:</strong> We explain everything in plain English</li>
-                <li><strong>Hands-on:</strong> You'll start using AI tools within 10 minutes</li>
-                <li><strong>Free first:</strong> All recommended tools have free tiers</li>
-                <li><strong>Real examples:</strong> Practical use cases you can try today</li>
-                <li><strong>No coding required:</strong> Everything is point-and-click simple</li>
+                <li><strong>General assistants (chatbots):</strong> ChatGPT, Claude, Google Gemini and Microsoft Copilot. You type or speak a request and they answer, draft, rewrite, summarize or explain. Most can also read a file you upload, search the web and create images.</li>
+                <li><strong>Answer engines:</strong> Perplexity is the best-known example. It is built around a web search and shows the pages it used next to the answer, which makes checking easier.</li>
+                <li><strong>Image tools:</strong> image creation inside ChatGPT and Gemini, Microsoft's free Bing Image Creator, and the AI features in design apps such as Canva. They turn a written description into a picture or change an existing one.</li>
+                <li><strong>Writing and productivity helpers:</strong> Grammarly in your browser and email, and the AI features now built into Microsoft 365, Google Workspace and note-taking apps. They work inside software you already use instead of in a separate chat window.</li>
             </ul>
 
-            <div class="success-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Your AI Journey Starts Here:</strong> By the end of this guide, you'll be confidently using AI for writing, research, image creation, and more. Let's begin!
-            </div>
-
-            <h3>What You'll Achieve</h3>
-            <div class="step-card">
-                <strong>Week 1:</strong> Use ChatGPT to write professional emails and summarize articles
-            </div>
-            <div class="step-card">
-                <strong>Week 2:</strong> Create stunning images with AI and edit photos like a pro
-            </div>
-            <div class="step-card">
-                <strong>Week 3:</strong> Automate repetitive tasks and boost productivity 3x
-            </div>
-            <div class="step-card">
-                <strong>Week 4:</strong> Explore advanced AI tools for your specific needs
-            </div>
+            <p>
+                The chatbots run on large language models: programs trained on very large amounts of text to predict which words are likely to come next. That single fact explains most of their behavior. They write fluently on almost any subject, but fluent is not the same as correct, and they do not "know" when they are wrong.
+            </p>
         </div>
 
         <!-- Section 2 -->
-        <div class="guide-section" id="what-is-ai">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> What is AI? (Explained Simply)</h2>
+        <div class="guide-section" id="strengths-limits">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span> What They Do Well, and Where They Fail</h2>
 
-            <h3>The Simple Definition</h3>
-            <p>
-                <strong>Artificial Intelligence (AI)</strong> is computer software that can understand questions, create content, make decisions, and learn from experience—kind of like having a super-smart assistant available 24/7.
-            </p>
-
-            <h3>Think of AI Like This:</h3>
+            <h3>Good uses for a beginner</h3>
             <ul>
-                <li><strong>Like autocorrect, but smarter:</strong> Your phone's autocorrect predicts the next word. AI can predict the next paragraph, image, or solution.</li>
-                <li><strong>Like a search engine, but it answers:</strong> Google finds websites. AI reads them and gives you the answer.</li>
-                <li><strong>Like a calculator, but for words and ideas:</strong> Calculators process numbers. AI processes language, images, and creativity.</li>
+                <li><strong>First drafts:</strong> emails, cover letters, short posts, a polite complaint to a landlord.</li>
+                <li><strong>Rewriting:</strong> shorter, more formal, friendlier, or in simpler words for a child or a non-native speaker.</li>
+                <li><strong>Summaries of text you provide:</strong> a long article, a contract you want to understand before asking a lawyer, meeting notes.</li>
+                <li><strong>Explanations with follow-up questions:</strong> "explain inflation", then "give me an example with grocery prices", then "quiz me".</li>
+                <li><strong>Lists and structure:</strong> ideas for a birthday party, a packing list, turning messy notes into a checklist or table.</li>
+                <li><strong>Everyday translation:</strong> understanding a message or a menu in another language.</li>
             </ul>
 
-            <h3>What AI Can Do (Real Examples)</h3>
-
-            <div class="tool-demo">
-                <strong>Example 1: Writing Assistant</strong>
-                <p><strong>You ask:</strong> "Write a professional email declining a meeting"</p>
-                <p><strong>AI creates:</strong> A polite, well-structured email in 3 seconds</p>
-            </div>
-
-            <div class="tool-demo">
-                <strong>Example 2: Image Creator</strong>
-                <p><strong>You type:</strong> "A sunset over mountains, oil painting style"</p>
-                <p><strong>AI generates:</strong> A beautiful, unique image in 10 seconds</p>
-            </div>
-
-            <div class="tool-demo">
-                <strong>Example 3: Research Helper</strong>
-                <p><strong>You ask:</strong> "Explain quantum computing like I'm 10 years old"</p>
-                <p><strong>AI explains:</strong> Complex topics in simple, easy language</p>
-            </div>
-
-            <h3>What AI CANNOT Do (Yet)</h3>
+            <h3>Where you should not rely on them</h3>
             <ul>
-                <li>Replace human judgment and creativity</li>
-                <li>Understand emotions and context perfectly</li>
-                <li>Access real-time information (most tools)</li>
-                <li>Verify all facts (it can make mistakes!)</li>
-                <li>Replace professional advice (medical, legal, etc.)</li>
+                <li><strong>Facts given without a source:</strong> names, dates, figures, quotes, laws, references to books or court cases.</li>
+                <li><strong>Recent events:</strong> unless the tool searches the web and shows you the links it used.</li>
+                <li><strong>Exact calculations and counting</strong> in long texts or tables: ask it to show its working, and check the result.</li>
+                <li><strong>Medical, legal, tax or money decisions:</strong> use AI to prepare your questions, not to replace a professional who is accountable for the advice.</li>
+                <li><strong>Anything about you:</strong> it only knows what you tell it, or what a memory feature has stored.</li>
             </ul>
 
             <div class="warning-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Important:</strong> AI is a powerful tool, but it's not magic. Always review AI outputs, fact-check important information, and use your own judgment.
+                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Same tone, right or wrong:</strong> an assistant states an invented fact in exactly the same confident tone as a correct one. You cannot tell them apart by how the answer sounds. Section 6 explains how to check.
             </div>
         </div>
 
         <!-- Section 3 -->
-        <div class="guide-section" id="first-steps">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span> Your First Steps with AI</h2>
+        <div class="guide-section" id="choose">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> How to Choose Your First Tool</h2>
 
-            <h3>Step 1: Choose Your First AI Tool (5 minutes)</h3>
-            <p>We recommend starting with <strong>ChatGPT</strong> - it's free, easy, and incredibly useful.</p>
+            <p>
+                There is no single best assistant, and the ranking changes every few months as new models come out. A more useful rule: start with the tool that fits the accounts and apps you already use, and stay with it for two weeks before trying another.
+            </p>
 
-            <div class="step-card">
-                <span class="step-number">1</span>
-                <strong>Go to:</strong> chat.openai.com
-            </div>
-            <div class="step-card">
-                <span class="step-number">2</span>
-                <strong>Click:</strong> "Sign up" (you can use your Google account)
-            </div>
-            <div class="step-card">
-                <span class="step-number">3</span>
-                <strong>Done!</strong> You now have access to ChatGPT
-            </div>
-
-            <h3>Step 2: Your First Conversation (10 minutes)</h3>
-            <p>Try these simple prompts to see AI in action:</p>
-
-            <div class="tool-demo">
-                <strong>Prompt 1: Get to Know AI</strong><br>
-                "Hello! I'm new to AI. Can you explain what you can help me with?"
+            <div class="table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr><th>Your situation</th><th>A sensible first tool</th><th>Why</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>You live in Gmail, Google Docs or an Android phone</td><td>Google Gemini</td><td>Uses your existing Google account; paid Google AI plans also include extra Google storage</td></tr>
+                        <tr><td>You use Word, Outlook and Windows</td><td>Microsoft Copilot</td><td>Free with a Microsoft account; higher limits are included in Microsoft 365 Personal, Family and Premium</td></tr>
+                        <tr><td>You want a general helper for writing and questions</td><td>ChatGPT or Claude</td><td>Both have free plans; give them the same task and keep the one whose answers you prefer</td></tr>
+                        <tr><td>You mostly look things up and want to see sources</td><td>Perplexity</td><td>Shows the web pages behind each answer (see our <a href="../reviews/chatbots/perplexity.html">Perplexity review</a>)</td></tr>
+                        <tr><td>You make posters, social posts or simple slides</td><td>Canva</td><td>AI features inside a design editor (see our <a href="../reviews/image/canva-ai.html">Canva AI review</a>)</td></tr>
+                        <tr><td>You want cleaner emails without changing how you work</td><td>Grammarly</td><td>Works in the browser and apps where you already write (see our <a href="../reviews/writing/grammarly.html">Grammarly review</a>)</td></tr>
+                    </tbody>
+                </table>
             </div>
 
-            <div class="tool-demo">
-                <strong>Prompt 2: Solve a Real Problem</strong><br>
-                "I need to write a birthday message for my mom. She loves gardening and cats. Make it heartfelt but not too formal."
-            </div>
+            <h3>Four questions before you sign up</h3>
+            <ul>
+                <li>Is the free plan large enough to try my real tasks for a week?</li>
+                <li>Does it work on both my phone and my computer?</li>
+                <li>Can I stop my conversations from being used to train its models?</li>
+                <li>Does it show sources when it states facts?</li>
+            </ul>
 
-            <div class="tool-demo">
-                <strong>Prompt 3: Learn Something</strong><br>
-                "Explain photosynthesis in simple terms, like you're teaching a curious 8-year-old."
-            </div>
-
-            <div class="tool-demo">
-                <strong>Prompt 4: Get Creative</strong><br>
-                "Give me 10 unique business name ideas for a coffee shop that also sells books."
-            </div>
-
-            <h3>Step 3: Understand How to Ask (The Magic Formula)</h3>
-            <p>Good prompts = Good results. Use this simple formula:</p>
-
-            <div class="success-box">
-                <strong>The CLEAR Formula:</strong>
-                <ul>
-                    <li><strong>C</strong>ontext: "I'm a small business owner..."</li>
-                    <li><strong>L</strong>ength: "Write a 100-word description..."</li>
-                    <li><strong>E</strong>xample: "Like this: [example]..."</li>
-                    <li><strong>A</strong>udience: "For teenage customers..."</li>
-                    <li><strong>R</strong>ole: "You are a marketing expert..."</li>
-                </ul>
-            </div>
-
-            <h3>Practice Exercise</h3>
-            <p>Transform this vague prompt into a great one:</p>
-            <div style="background: var(--bg-tertiary); padding: var(--space-md); border-radius: var(--radius-md); margin: var(--space-md) 0;">
-                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Bad:</strong> "Write about productivity"</p>
-                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Good:</strong> "You are a productivity coach. Write a 200-word motivational post for busy parents about how to find 30 minutes of personal time each day. Use an encouraging, friendly tone."</p>
+            <div class="tip-box">
+                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Going further:</strong> if you are hesitating between the two most common $20 subscriptions, read <a href="../blog/chatgpt-vs-claude-subscription.html">ChatGPT Plus vs Claude Pro</a>. For a deeper technical comparison of how chatbots work, prompting methods and APIs, see our <a href="ai-chatbots-guide-pro.html">professional AI chatbots guide</a>. All assistants we cover are listed on the <a href="../categories/ai-chatbots.html">AI chatbots category page</a>.
             </div>
         </div>
 
         <!-- Section 4 -->
-        <div class="guide-section" id="essential-tools">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></span> Essential AI Tools for Beginners</h2>
+        <div class="guide-section" id="pricing">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></span> Free vs Paid, as of December 2026</h2>
 
-            <h3>The "Big 3" Free Tools to Start</h3>
+            <p>
+                Every service below has a free plan, and a free plan is enough to learn. Free plans limit how many messages you can send before a waiting period, give access to fewer features and, in some cases, show ads. Paid plans raise those limits and unlock more capable models and features such as longer research reports.
+            </p>
 
-            <div class="step-card">
-                <h4>1. ChatGPT (OpenAI) - Your AI Assistant</h4>
-                <p><strong>Best for:</strong> Writing, research, learning, brainstorming</p>
-                <p><strong>Free tier:</strong> Unlimited basic usage</p>
-                <p><strong>Start with:</strong> "Write a grocery shopping list for healthy meals this week"</p>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: 95%;"></div>
-                </div>
-                <small>95% of beginners start here</small>
+            <div class="table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr><th>Service</th><th>Free plan</th><th>Paid plans (US prices, as of December 2026)</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>ChatGPT</td><td>Yes, with message limits; may show ads</td><td>Go $8/month (may show ads); Plus $20/month; Pro in three tiers at $100, $200 and $500/month</td></tr>
+                        <tr><td>Claude</td><td>Yes, with limits that reset every 5 hours and weekly</td><td>Pro $20/month, or $17/month billed $200 per year; Max from $100/month</td></tr>
+                        <tr><td>Google Gemini</td><td>Yes</td><td>Google AI Pro $19.99/month (includes 5 TB of storage); Ultra from $99.99/month; a cheaper Google AI Plus tier exists in some countries</td></tr>
+                        <tr><td>Microsoft Copilot</td><td>Yes, with a Microsoft account</td><td>Included with higher limits in Microsoft 365 Personal ($9.99/month), Family ($12.99/month) and Premium ($19.99/month)</td></tr>
+                        <tr><td>Perplexity</td><td>Yes</td><td>Pro $20/month or $200/year; Max $200/month</td></tr>
+                        <tr><td>Grammarly</td><td>Yes: spelling, grammar and 100 AI prompts per month</td><td>Pro listed at $12 per member; check at checkout whether that is monthly or annual billing</td></tr>
+                    </tbody>
+                </table>
             </div>
 
-            <div class="step-card">
-                <h4>2. DALL-E or Bing Image Creator - AI Image Generator</h4>
-                <p><strong>Best for:</strong> Creating images, logos, artwork, social media content</p>
-                <p><strong>Free tier:</strong> 15-25 images per day</p>
-                <p><strong>Start with:</strong> "A friendly robot teaching a classroom of children"</p>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: 75%;"></div>
-                </div>
-                <small>75% find this fun and useful</small>
-            </div>
+            <p>
+                Prices are before tax, differ by country, and introductory discounts are common. Check the official pricing page on the day you subscribe.
+            </p>
 
-            <div class="step-card">
-                <h4>3. Grammarly - AI Writing Helper</h4>
-                <p><strong>Best for:</strong> Fixing grammar, improving writing, tone suggestions</p>
-                <p><strong>Free tier:</strong> Basic grammar and spell check</p>
-                <p><strong>Start with:</strong> Install the browser extension and write an email</p>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: 80%;"></div>
-                </div>
-                <small>80% use it daily after trying</small>
-            </div>
+            <h3>Ads in free chatbots</h3>
+            <p>
+                OpenAI began testing ads in ChatGPT in the United States on February 9, 2026. According to its <a href="https://help.openai.com/en/articles/20001047-ads-in-chatgpt" rel="noopener noreferrer" target="_blank">help page on ads</a>, they may appear for Free and Go users, are labeled as sponsored, and are not shown in Plus, Pro or business accounts, nor in Temporary Chats. OpenAI states that advertisers cannot change the answers and that conversations are not shared with advertisers.
+            </p>
 
-            <h3>What to Try Next (Week 2+)</h3>
-            <ul>
-                <li><strong>Perplexity AI:</strong> Research tool that cites sources</li>
-                <li><strong>Claude:</strong> Great for long documents and analysis</li>
-                <li><strong>Canva AI:</strong> Design posters, logos, presentations</li>
-                <li><strong>ElevenLabs:</strong> Convert text to realistic voice</li>
-            </ul>
-
-            <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Beginner Tip:</strong> Master ONE tool before trying another. Spend a week with ChatGPT, learn it deeply, then expand to images, then voice, etc.
+            <div class="success-box">
+                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> When paying makes sense:</strong> you hit the free limit several times a week on tasks that matter to you, or you need a specific paid feature. Pay for one service, monthly, and cancel if you stop using it. Two $20 subscriptions rarely give twice the value of one.
             </div>
         </div>
 
         <!-- Section 5 -->
-        <div class="guide-section" id="practical-uses">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></span> Practical Uses for Everyday Life</h2>
+        <div class="guide-section" id="privacy">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span> Privacy: What Happens to What You Type</h2>
 
-            <h3>Personal Life</h3>
-            <ul>
-                <li><strong>Emails & Messages:</strong> Draft, reply, or polish any message</li>
-                <li><strong>Learning:</strong> Explain any topic, tutor in any subject</li>
-                <li><strong>Meal Planning:</strong> Create weekly menus, shopping lists, recipes</li>
-                <li><strong>Travel:</strong> Plan itineraries, translate languages, find recommendations</li>
-                <li><strong>Health:</strong> Understand medical terms (not a substitute for doctors!)</li>
-                <li><strong>DIY Projects:</strong> Get step-by-step instructions for repairs</li>
-            </ul>
+            <p>
+                Personal accounts on consumer chatbots keep your conversations, and depending on your settings they can be used to improve the company's models. Some conversations can also be read by human reviewers. Accounts provided by an employer or a school follow separate rules set by that organization. Spend two minutes in the settings before your first real conversation.
+            </p>
 
-            <h3>Work & Career</h3>
-            <ul>
-                <li><strong>Job Applications:</strong> Tailor resumes, write cover letters</li>
-                <li><strong>Presentations:</strong> Create slide outlines, speaker notes</li>
-                <li><strong>Meeting Notes:</strong> Summarize long meetings or documents</li>
-                <li><strong>Customer Service:</strong> Draft professional responses</li>
-                <li><strong>Marketing:</strong> Generate social media posts, ad copy</li>
-                <li><strong>Data Analysis:</strong> Understand spreadsheets, create formulas</li>
-            </ul>
-
-            <h3>Creativity & Hobbies</h3>
-            <ul>
-                <li><strong>Writing:</strong> Stories, poems, blog posts, scripts</li>
-                <li><strong>Art:</strong> Generate ideas, create digital art, design logos</li>
-                <li><strong>Music:</strong> Generate lyrics, song ideas, chord progressions</li>
-                <li><strong>Photography:</strong> Edit photos, remove backgrounds, enhance</li>
-                <li><strong>Gaming:</strong> Create character backstories, world-building</li>
-            </ul>
-
-            <h3>Real-World Examples</h3>
-
-            <div class="tool-demo">
-                <strong>Sarah, Teacher:</strong><br>
-                "I use ChatGPT to create personalized quizzes, explain concepts in different ways, and generate engaging classroom activities. Saves me 5 hours per week!"
+            <div class="table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr><th>Service</th><th>Setting to check</th><th>Worth knowing</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>ChatGPT</td><td>Settings &gt; Data controls &gt; "Improve the model for everyone"</td><td>Temporary Chats are not used for training and do not appear in history, but may be kept up to 30 days for safety. Rating an answer with a thumb can still send that conversation for training (<a href="https://help.openai.com/en/articles/7730893-data-controls-faq" rel="noopener noreferrer" target="_blank">OpenAI data controls FAQ</a>).</td></tr>
+                        <tr><td>Claude</td><td>Privacy settings &gt; "Model Improvement"</td><td>Incognito chats are not used for training. Conversations you rate with a thumb are kept up to 5 years (<a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" rel="noopener noreferrer" target="_blank">Anthropic privacy center</a>).</td></tr>
+                        <tr><td>Google Gemini</td><td>Gemini History</td><td>A subset of chats is reviewed by people. With History off, new chats are still kept for about two months, and reviewed chats up to three years (<a href="https://support.google.com/gemini/answer/13594961?hl=en" rel="noopener noreferrer" target="_blank">Gemini privacy hub</a>).</td></tr>
+                    </tbody>
+                </table>
             </div>
 
-            <div class="tool-demo">
-                <strong>Mike, Small Business Owner:</strong><br>
-                "AI writes my social media posts, creates promotional images, and helps respond to customer reviews. My engagement tripled!"
+            <div class="warning-box">
+                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Never paste into a chatbot:</strong>
+                <ul>
+                    <li>Passwords, one-time codes, card or bank account numbers</li>
+                    <li>Social Security, passport or driver's license numbers</li>
+                    <li>Full medical records, or private details about other people</li>
+                    <li>Work documents, unless your employer has approved that tool for them</li>
+                </ul>
+                If you want help with a sensitive document, replace names and numbers with placeholders first.
             </div>
 
-            <div class="tool-demo">
-                <strong>Lisa, Student:</strong><br>
-                "I use AI to explain difficult textbook passages, create study guides, and practice for exams. My grades improved significantly."
-            </div>
+            <p>
+                Also watch out for copycat apps. Install assistants from the official website or from the app store listing whose developer is the real company (OpenAI, Anthropic, Google, Microsoft, Perplexity).
+            </p>
         </div>
 
         <!-- Section 6 -->
-        <div class="guide-section" id="free-tools">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></span> Best Free AI Tools to Start With</h2>
+        <div class="guide-section" id="checking">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span> How to Check an AI Answer</h2>
 
-            <h3>100% Free Forever</h3>
+            <p>
+                When an assistant invents something and presents it as fact, it is called a hallucination: a book that does not exist, a wrong date, a quote nobody said, a court case that was never decided. It happens with every chatbot, paid or free. These habits catch most of it.
+            </p>
+
             <ol>
-                <li><strong>ChatGPT:</strong> chat.openai.com (Free tier unlimited)</li>
-                <li><strong>Bing Chat:</strong> bing.com/chat (Free with Edge browser)</li>
-                <li><strong>Google Bard/Gemini:</strong> bard.google.com (Free)</li>
-                <li><strong>Perplexity:</strong> perplexity.ai (Free tier generous)</li>
-                <li><strong>Windsurf IDE:</strong> codeium.com/windsurf (Free coding AI)</li>
+                <li><strong>Ask for sources, then open them.</strong> Check that each link exists and actually says what the answer claims. A source that does not load, or says something else, is a warning sign for the whole answer.</li>
+                <li><strong>Verify the specifics.</strong> Names, numbers, dates, prices, opening hours and quotes are where errors hide. Check them on the official website.</li>
+                <li><strong>Ask twice.</strong> Rephrase the question, or ask a second assistant. If the answers disagree on a fact, treat that fact as unconfirmed.</li>
+                <li><strong>Work from your own document.</strong> When you upload a file and ask questions about it, answers are easier to check. Ask for the page or paragraph each point comes from.</li>
+                <li><strong>Ask what it is unsure about.</strong> "Which parts of this answer should I double-check?" often brings out the weak points.</li>
+                <li><strong>Keep the stakes in mind.</strong> A wrong fact in a birthday poem does not matter. A wrong dose, deadline or legal rule does: confirm those with a professional or an official source.</li>
             </ol>
-
-            <h3>Free Tiers (Generous Limits)</h3>
-            <ol>
-                <li><strong>Claude:</strong> claude.ai (Free tier very capable)</li>
-                <li><strong>Canva:</strong> canva.com (AI design features in free plan)</li>
-                <li><strong>Grammarly:</strong> grammarly.com (Basic writing help free)</li>
-                <li><strong>Remove.bg:</strong> remove.bg (50 images/month free)</li>
-                <li><strong>Lumen5:</strong> lumen5.com (Video creation free tier)</li>
-            </ol>
-
-            <div class="success-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Pro Tip:</strong> You can accomplish 90% of your AI needs with completely free tools. Only upgrade to paid when you're sure it's worth it!
-            </div>
         </div>
 
         <!-- Section 7 -->
-        <div class="guide-section" id="common-mistakes">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> Common Beginner Mistakes to Avoid</h2>
+        <div class="guide-section" id="first-week">
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg></span> Your First Week, Step by Step</h2>
 
-            <h3>Mistake #1: Being Too Vague</h3>
+            <p>About 15 minutes a day, with one free assistant. Use real tasks from your own life: you learn faster, and you can judge the results.</p>
+
+            <div class="step-card">
+                <span class="step-number">1</span>
+                <strong>Day 1, set up:</strong> create an account on the official site or app, then open the privacy settings from section 5 and choose what you are comfortable with.
+            </div>
+            <div class="step-card">
+                <span class="step-number">2</span>
+                <strong>Day 2, rewrite something:</strong> paste an email you need to send and ask for a shorter, more polite version. Then ask for a second version in a different tone.
+            </div>
+            <div class="step-card">
+                <span class="step-number">3</span>
+                <strong>Day 3, summarize:</strong> give it a long article or a document you are allowed to share. Ask for five key points and three questions you should ask about it.
+            </div>
+            <div class="step-card">
+                <span class="step-number">4</span>
+                <strong>Day 4, learn:</strong> ask it to explain a topic you are curious about, then ask "quiz me with five questions" and answer them.
+            </div>
+            <div class="step-card">
+                <span class="step-number">5</span>
+                <strong>Day 5, make an image:</strong> describe a birthday card or a poster in detail: subject, style, colors, text. Change one element at a time.
+            </div>
+            <div class="step-card">
+                <span class="step-number">6</span>
+                <strong>Day 6, catch a mistake:</strong> ask about something you know well, such as your town, your job or a hobby. Note what it gets wrong. This is the best lesson in why checking matters.
+            </div>
+            <div class="step-card">
+                <span class="step-number">7</span>
+                <strong>Day 7, decide:</strong> keep the free plan, try a second assistant on the same tasks, or pay for one month if you kept hitting the limit.
+            </div>
+
+            <h3>How to write a good request</h3>
+            <p>Say what you want, for whom, with what background, in what format and at what length. Then refine the answer in follow-up messages instead of starting over.</p>
             <div style="background: var(--bg-tertiary); padding: var(--space-md); border-radius: var(--radius-md); margin: var(--space-md) 0;">
-                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Don't say:</strong> "Write something about cats"</p>
-                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Do say:</strong> "Write a 150-word fun fact article about why cats purr, for cat lovers who enjoy learning trivia"</p>
+                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> Vague:</strong> "Write about saving money"</p>
+                <p><strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Clear:</strong> "I'm a parent of two with a tight monthly budget. Give me 8 practical ways to cut grocery spending, as a bulleted list, one sentence each, no product brands."</p>
             </div>
-
-            <h3>Mistake #2: Trusting AI Blindly</h3>
-            <p>AI can make up facts that sound real. Always:</p>
-            <ul>
-                <li>Verify important information</li>
-                <li>Check dates and statistics</li>
-                <li>Cross-reference with authoritative sources</li>
-                <li>Use your common sense</li>
-            </ul>
-
-            <h3>Mistake #3: Giving Up Too Fast</h3>
-            <p>If the first result isn't perfect:</p>
-            <ul>
-                <li>Refine your prompt and try again</li>
-                <li>Ask AI to revise: "Make it shorter" or "Use simpler words"</li>
-                <li>Be specific about what you didn't like</li>
-            </ul>
-
-            <h3>Mistake #4: Not Experimenting</h3>
-            <p>The best way to learn is to play! Try:</p>
-            <ul>
-                <li>Asking the same question different ways</li>
-                <li>Testing wild, creative prompts</li>
-                <li>Combining multiple requests</li>
-                <li>Asking AI to explain its own responses</li>
-            </ul>
-
-            <h3>Mistake #5: Sharing Sensitive Info</h3>
-            <div class="warning-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> NEVER Share:</strong>
-                <ul>
-                    <li>Passwords or credit card numbers</li>
-                    <li>Private medical information</li>
-                    <li>Confidential work documents</li>
-                    <li>Personal addresses or phone numbers</li>
-                </ul>
-                Your conversations may be used to train AI models.
-            </div>
+            <p>Useful follow-ups: "shorter", "simpler words", "as a table", "what did you assume?", "give me two other options".</p>
         </div>
 
         <!-- Section 8 -->
-        <div class="guide-section" id="next-steps">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span> What to Learn Next</h2>
+        <div class="guide-section" id="faq">
+            <h2><span class="icon-emoji"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span> Frequently Asked Questions</h2>
 
-            <h3>Your 30-Day AI Mastery Plan</h3>
+            <h3>Do I need to pay to learn AI tools?</h3>
+            <p>No. Every service in the table above has a free plan. Pay only once you know which tool you use and which limit you keep hitting.</p>
 
-            <div class="step-card">
-                <strong>Days 1-7: Foundation</strong>
-                <ul>
-                    <li>Use ChatGPT daily for at least 3 different tasks</li>
-                    <li>Practice writing better prompts</li>
-                    <li>Try all examples in this guide</li>
-                </ul>
-            </div>
+            <h3>Which AI assistant is the best for beginners?</h3>
+            <p>The one that fits the apps you already use. ChatGPT, Claude, Gemini and Copilot handle everyday tasks; the differences show on specific tasks, so try two of them on the same request and compare.</p>
 
-            <div class="step-card">
-                <strong>Days 8-14: Expand</strong>
-                <ul>
-                    <li>Try image generation (DALL-E, Midjourney free trial)</li>
-                    <li>Explore Claude for long document analysis</li>
-                    <li>Install Grammarly browser extension</li>
-                </ul>
-            </div>
+            <h3>Can the assistant read my email or my files?</h3>
+            <p>Only what you upload, paste or explicitly connect. Some assistants can link to services such as email or cloud storage if you allow it; you can review and remove those connections in the settings.</p>
 
-            <div class="step-card">
-                <strong>Days 15-21: Specialize</strong>
-                <ul>
-                    <li>Choose tools for your specific needs (work, hobbies)</li>
-                    <li>Learn advanced prompting techniques</li>
-                    <li>Join AI communities (Reddit, Discord)</li>
-                </ul>
-            </div>
+            <h3>Does the AI remember our past conversations?</h3>
+            <p>Several assistants, including ChatGPT and Claude, offer a memory feature. You can see what is stored, delete it, or switch the feature off in the settings.</p>
 
-            <div class="step-card">
-                <strong>Days 22-30: Master</strong>
-                <ul>
-                    <li>Create workflows combining multiple AI tools</li>
-                    <li>Teach someone else what you've learned</li>
-                    <li>Decide if paid tiers are worth it for you</li>
-                </ul>
-            </div>
+            <h3>Is it acceptable to use AI at school or at work?</h3>
+            <p>It depends on the rules of your school or employer, and they vary widely. Ask first, use the tools they approve, and say when a text was drafted with AI if the rules require it.</p>
 
-            <h3>Recommended Learning Path by Interest</h3>
-
-            <p><strong>For Writers:</strong></p>
-            <ol>
-                <li>Master ChatGPT for drafting and editing</li>
-                <li>Learn Claude for long-form content</li>
-                <li>Try Jasper or Copy.ai for marketing copy</li>
-                <li>Explore Grammarly Premium</li>
-            </ol>
-
-            <p><strong>For Creators:</strong></p>
-            <ol>
-                <li>Start with DALL-E or Bing Image Creator</li>
-                <li>Try Midjourney (paid but worth it)</li>
-                <li>Explore Runway for video editing</li>
-                <li>Learn ElevenLabs for voice</li>
-            </ol>
-
-            <p><strong>For Professionals:</strong></p>
-            <ol>
-                <li>Master ChatGPT for emails and documents</li>
-                <li>Try Notion AI or Mem for note-taking</li>
-                <li>Explore Otter.ai for meeting transcription</li>
-                <li>Learn Fireflies for call recording</li>
-            </ol>
-        </div>
-
-        <!-- Section 9 -->
-        <div class="guide-section" id="resources">
-            <h2><span class="icon-emoji"><svg class="neon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span> Free Resources & Community</h2>
-
-            <h3>Free Learning Resources</h3>
-            <ul>
-                <li><strong>YouTube Channels:</strong>
-                    <ul>
-                        <li>AI Explained</li>
-                        <li>Matt Wolfe (AI news and tutorials)</li>
-                        <li>Skill Leap AI (practical tutorials)</li>
-                    </ul>
-                </li>
-                <li><strong>Reddit Communities:</strong>
-                    <ul>
-                        <li>r/artificial - General AI discussion</li>
-                        <li>r/ChatGPT - Tips and prompts</li>
-                        <li>r/StableDiffusion - Image generation</li>
-                    </ul>
-                </li>
-                <li><strong>Newsletters:</strong>
-                    <ul>
-                        <li>The Rundown AI (daily AI news)</li>
-                        <li>AI Breakfast (weekly digest)</li>
-                        <li>Ben's Bites (fun AI updates)</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <h3>Prompt Libraries (Copy & Use)</h3>
-            <ul>
-                <li><strong>PromptBase:</strong> promptbase.com (buy/sell prompts)</li>
-                <li><strong>FlowGPT:</strong> flowgpt.com (free prompt sharing)</li>
-                <li><strong>Awesome ChatGPT Prompts:</strong> GitHub repository</li>
-            </ul>
-
-            <h3>Stay Updated</h3>
-            <p>AI evolves fast! Follow:</p>
-            <ul>
-                <li><strong>OpenAI Blog:</strong> openai.com/blog</li>
-                <li><strong>Anthropic Blog:</strong> anthropic.com/news</li>
-                <li><strong>Google AI Blog:</strong> ai.googleblog.com</li>
-                <li><strong>Twitter/X:</strong> @OpenAI, @AnthropicAI, @GoogleAI</li>
-            </ul>
-
-            <div class="tip-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8a6 6 0 10-12 0c0 1.33.47 2.48 1.5 3.5.76.76 1.23 1.52 1.41 2.5"/></svg> Final Tip:</strong> The AI field changes every week. New tools launch, old ones improve, capabilities expand. Stay curious, keep experimenting, and have fun!
-            </div>
+            <h3>Can I use AI-generated images anywhere?</h3>
+            <p>Not automatically. Each service has its own terms on personal and commercial use. Read them before using an image for a business, and avoid creating images of real people or trademarked logos.</p>
         </div>
 
         <!-- Conclusion -->
         <div class="guide-section">
-            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5.8 11.3L2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M18 5h.01"/><circle cx="12" cy="12" r="2"/></svg></span> You're Ready!</h2>
-            <p>
-                Congratulations! You now know more about AI than 90% of people. You understand what AI is, how to use it, which tools to try, and how to avoid common mistakes.
-            </p>
-
-            <h3>Your Action Plan (Start Today!)</h3>
+            <h2><span class="icon-emoji"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5.8 11.3L2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M18 5h.01"/><circle cx="12" cy="12" r="2"/></svg></span> In Short</h2>
             <ol>
-                <li><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Sign up for ChatGPT (5 minutes)</li>
-                <li><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Try your first 3 prompts (10 minutes)</li>
-                <li><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Use AI to solve one real problem today</li>
-                <li><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Bookmark this guide for reference</li>
-                <li><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Share what you learned with a friend</li>
+                <li>Pick one assistant that matches the apps you already use.</li>
+                <li>Set its privacy options before your first real conversation.</li>
+                <li>Use it for drafts, rewriting, summaries and explanations.</li>
+                <li>Check every fact that matters, and keep sensitive data out.</li>
+                <li>Pay only when a free limit actually gets in your way.</li>
             </ol>
-
-            <div class="success-box">
-                <strong><svg class="neon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg> Remember:</strong> Everyone starts as a beginner. The fact that you're here, learning, already puts you ahead. AI is a tool that gets better the more you use it. Start simple, stay curious, and enjoy the journey!
-            </div>
+            <p>Products, models and prices in this field change often. This guide was last checked against the official pages on December 11, 2026.</p>
         </div>
 
         <!-- CTA -->
