@@ -158,14 +158,16 @@
 <body>
 <nav class="nav"><div class="w">
     <a class="logo" href="index.html" aria-label="TechVernia — home"><img class="mk" src="assets/images/brand/techvernia-mark.webp" alt=""><img class="wm" src="assets/images/brand/techvernia-wordmark.webp" alt="TechVernia"></a>
-    <div class="nav-links"><a href="pages/categories.html">Tools</a><a href="pages/comparisons.html">Compare</a><a href="pages/guides.html">Guides</a><a href="pages/blog.html">News</a><a href="pages/ai-history.html">AI History</a><a href="pages/about.html">About</a></div>
+    <div class="nav-links"><a href="pages/categories.html">Tools</a><a href="pages/comparisons.html">Compare</a><a href="pages/guides.html">Guides</a><a href="pages/blog.html">Blog</a><a href="pages/ai-history.html">AI History</a><a href="pages/about.html">About</a></div>
     <div class="nav-right">
-      <a class="icon-btn" href="pages/categories.html" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></a>
+      <a class="icon-btn" href="pages/categories.html" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></a>
+
       <div class="language-selector">
         <button type="button" class="icon-btn lang-btn" id="lang-btn" aria-label="Language" aria-haspopup="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span class="lang-current">EN</span></button>
         <div class="lang-dropdown" id="lang-dropdown"><button type="button" class="lang-option active" data-lang="en" lang="en"><span class="code">EN</span>English</button><button type="button" class="lang-option" data-lang="es" lang="es"><span class="code">ES</span>Español</button><button type="button" class="lang-option" data-lang="fr" lang="fr"><span class="code">FR</span>Français</button><button type="button" class="lang-option" data-lang="de" lang="de"><span class="code">DE</span>Deutsch</button><button type="button" class="lang-option" data-lang="pt" lang="pt"><span class="code">PT</span>Português</button><button type="button" class="lang-option" data-lang="zh" lang="zh"><span class="code">ZH</span>中文</button><button type="button" class="lang-option" data-lang="ja" lang="ja"><span class="code">JA</span>日本語</button><button type="button" class="lang-option" data-lang="ko" lang="ko"><span class="code">KO</span>한국어</button><button type="button" class="lang-option" data-lang="ar" lang="ar"><span class="code">AR</span>العربية</button><button type="button" class="lang-option" data-lang="hi" lang="hi"><span class="code">HI</span>हिन्दी</button></div>
       </div>
       <a class="pill pill-solid" href="pages/categories.html" style="height:38px;padding:0 18px">Browse tools</a>
+      <button type="button" class="icon-btn nav-burger" aria-label="Open menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
     </div>
   </div></nav>
 <main>
@@ -220,12 +222,13 @@
   <div class="foot-grid">
     <div><img class="foot-logo" src="assets/images/brand/techvernia-logo.webp" alt="TechVernia"><p>Independent reviews, comparisons and guides for the AI tools worth your time.</p></div>
     <div><h4>Tools</h4><ul><li><a href="pages/categories/ai-chatbots.html">Chatbots</a></li><li><a href="pages/categories/ai-coding.html">Coding</a></li><li><a href="pages/categories/ai-video.html">Video</a></li><li><a href="pages/categories.html">All 22 categories</a></li></ul></div>
-    <div><h4>Resources</h4><ul><li><a href="pages/guides.html">Guides</a></li><li><a href="pages/comparisons.html">Compare</a></li><li><a href="pages/blog.html">News</a></li><li><a href="pages/glossary.html">AI Glossary</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="pages/guides.html">Guides</a></li><li><a href="pages/comparisons.html">Compare</a></li><li><a href="pages/blog.html">Blog</a></li><li><a href="pages/glossary.html">AI Glossary</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="pages/about.html">About</a></li><li><a href="pages/contact.html">Contact</a></li><li><a href="pages/privacy.html">Privacy</a></li><li><a href="pages/affiliate.html">Affiliate disclosure</a></li></ul></div>
   </div>
   <div class="foot-bottom"><span>© 2026 TechVernia</span><span>Some links are affiliate links. We may earn a commission at no extra cost to you.</span></div>
 </div></footer>
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
+<script>(function(){var n=document.querySelector(".nav"),b=n&&n.querySelector(".nav-burger");if(!b)return;function s(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");}b.addEventListener("click",function(){s(!n.classList.contains("open"));});n.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click",function(){s(false);});});document.addEventListener("keydown",function(e){if(e.key==="Escape")s(false);});})();</script>
 </body>
 </html>

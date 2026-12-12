@@ -311,3 +311,15 @@ h1, h2, h3, .review-hero-info h1, .guide-hero h1, .cert-hero h1 {
 
 /* English-only site (November 2026): language selector disabled */
 .language-selector{display:none!important}
+
+/* Mobile menu fix (2026-12-11): backdrop-filter and overflow-x:hidden on the
+   navbar turned it into a 65px clipping box for the fixed .nav-menu, so the
+   burger opened an invisible menu. Solid background instead on small screens. */
+@media (max-width: 1024px) {
+  .navbar, .navbar.scrolled {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(0, 0, 0, 0.94) !important;
+    overflow: visible !important;
+  }
+}
