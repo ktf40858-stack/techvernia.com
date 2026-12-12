@@ -824,7 +824,7 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/categories.html</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,7 +866,7 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/categories/ai-coding.html</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1058,25 +1058,25 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/comparisons/coding/cursor-vs-windsurf.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 <url>
     <loc>https://techvernia.com/pages/comparisons/coding/github-copilot-vs-codeium.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 <url>
     <loc>https://techvernia.com/pages/comparisons/coding/github-copilot-vs-cursor.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 <url>
     <loc>https://techvernia.com/pages/comparisons/coding/github-copilot-vs-tabnine.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1777,12 +1777,6 @@
     <priority>0.7</priority>
   </url>
 <url>
-    <loc>https://techvernia.com/pages/reviews/coding/codeium.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-<url>
     <loc>https://techvernia.com/pages/reviews/coding/codewhisperer.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -1796,7 +1790,7 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/reviews/coding/cursor.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1862,7 +1856,7 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/reviews/coding/tabnine.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1874,7 +1868,7 @@
   </url>
 <url>
     <loc>https://techvernia.com/pages/reviews/coding/windsurf.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
